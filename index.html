@@ -1,0 +1,2629 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f6f6f4" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#0b0b0c" media="(prefers-color-scheme: dark)" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="NekoPass" />
+  <title>NekoPass — Brankas Sandi Minimalis</title>
+  <link id="appFavicon" rel="icon" type="image/png" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMjU2IiB3aWR0aD0iMjU2IiBoZWlnaHQ9IjI1NiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJOZWtvUGFzcyBJY29uIj4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iaWNvbkdvbGQiIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iI0ZGRTA2NiIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjYwJSIgc3RvcC1jb2xvcj0iI0Y0QjQwMCIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiNEOTkwMDAiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9Imljb25GdXIiIHgxPSIwIiB5MT0iMCIgeDI9IjAiIHkyPSIxIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iI0ZGRkZGRiIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiNFRkVERTciLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgoKICA8IS0tIFJlZmluZWQgd2FybSBvZmYtd2hpdGUgcm91bmRlZCBzcXVhcmUgYmFzZSAtLT4KICA8cmVjdCB3aWR0aD0iMjU2IiBoZWlnaHQ9IjI1NiIgcng9IjU2IiBmaWxsPSIjRjZGNUYwIi8+CgogIDwhLS0gTWluaW1hbGlzdCBvYnNpZGlhbiBzaGllbGQgc2lsaG91ZXR0ZSAoc2FtZSBjb25jZXB0IGFzIGJlZm9yZSkgLS0+CiAgPHBhdGggZD0iTTEyOCAzMCBMMjA0IDU4IEMyMDQgMTI4LCAxODQgMTg4LCAxMjggMjI2IEM3MiAxODgsIDUyIDEyOCwgNTIgNTggWiIKICAgIGZpbGw9IiMxODE4MUEiLz4KCiAgPCEtLSBXaGl0ZSBKYXBhbmVzZSBDYXQgSGVhZCBpbnNpZGUgc2hpZWxkIC0tPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDAsIDYpIj4KICAgIDwhLS0gTGVmdCBFYXIgLS0+CiAgICA8cGF0aCBkPSJNODQgMTAyIEw3OCA1OCBDNzcgNTIsIDg0IDQ5LCA4OSA1MyBMMTE0IDczIFoiIGZpbGw9IiNGRkZGRkYiLz4KICAgIDxwYXRoIGQ9Ik04OCA5NCBMODUgNjUgTDEwNSA3OSBaIiBmaWxsPSIjRjZCOEIwIi8+CiAgICA8IS0tIFJpZ2h0IEVhciAtLT4KICAgIDxwYXRoIGQ9Ik0xNzIgMTAyIEwxNzggNTggQzE3OSA1MiwgMTcyIDQ5LCAxNjcgNTMgTDE0MiA3MyBaIiBmaWxsPSIjRkZGRkZGIi8+CiAgICA8cGF0aCBkPSJNMTY4IDk0IEwxNzEgNjUgTDE1MSA3OSBaIiBmaWxsPSIjRjZCOEIwIi8+CgogICAgPCEtLSBIZWFkIC0tPgogICAgPHBhdGggZD0iTTEyOCA2OSBDOTIgNjksIDcyIDkwLCA3MiAxMTcgQzcyIDE0MiwgOTQgMTU5LCAxMjggMTU5IEMxNjIgMTU5LCAxODQgMTQyLCAxODQgMTE3IEMxODQgOTAsIDE2NCA2OSwgMTI4IDY5IFoiCiAgICAgIGZpbGw9InVybCgjaWNvbkZ1cikiLz4KCiAgICA8IS0tIFJvc3kgY2hlZWtzIC0tPgogICAgPGVsbGlwc2UgY3g9Ijk0IiBjeT0iMTI3IiByeD0iOCIgcnk9IjQuNSIgZmlsbD0iI0Y4QzJCQyIgZmlsbC1vcGFjaXR5PSIwLjciLz4KICAgIDxlbGxpcHNlIGN4PSIxNjIiIGN5PSIxMjciIHJ4PSI4IiByeT0iNC41IiBmaWxsPSIjRjhDMkJDIiBmaWxsLW9wYWNpdHk9IjAuNyIvPgoKICAgIDwhLS0gRXllcyAtLT4KICAgIDxjaXJjbGUgY3g9IjEwNiIgY3k9IjExNCIgcj0iNS44IiBmaWxsPSIjMTgxODFBIi8+CiAgICA8Y2lyY2xlIGN4PSIxMDQuMiIgY3k9IjExMiIgcj0iMS45IiBmaWxsPSIjRkZGRkZGIi8+CiAgICA8Y2lyY2xlIGN4PSIxNTAiIGN5PSIxMTQiIHI9IjUuOCIgZmlsbD0iIzE4MTgxQSIvPgogICAgPGNpcmNsZSBjeD0iMTQ4LjIiIGN5PSIxMTIiIHI9IjEuOSIgZmlsbD0iI0ZGRkZGRiIvPgoKICAgIDwhLS0gTm9zZSAmIGdlbnRsZSBzbWlsZSAtLT4KICAgIDxwYXRoIGQ9Ik0xMjMuNSAxMjMgQzEyMy41IDEyMC44LCAxMzIuNSAxMjAuOCwgMTMyLjUgMTIzIEMxMzIuNSAxMjUuNSwgMTI5LjIgMTI4LCAxMjggMTI4IEMxMjYuOCAxMjgsIDEyMy41IDEyNS41LCAxMjMuNSAxMjMgWiIgZmlsbD0iIzE4MTgxQSIvPgogICAgPHBhdGggZD0iTTEyOCAxMjggQzEyOCAxMzMsIDEyMiAxMzUsIDExOCAxMzIuNSBNMTI4IDEyOCBDMTI4IDEzMywgMTM0IDEzNSwgMTM4IDEzMi41IgogICAgICBmaWxsPSJub25lIiBzdHJva2U9IiMxODE4MUEiIHN0cm9rZS13aWR0aD0iMy42IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KCiAgICA8IS0tIFllbGxvdyBDb2xsYXIgQmFuZCAtLT4KICAgIDxwYXRoIGQ9Ik05MCAxNTEgQzEwNCAxNjIsIDE1MiAxNjIsIDE2NiAxNTEgTDE2OCAxNjIgQzE1MSAxNzQsIDEwNSAxNzQsIDg4IDE2MiBaIgogICAgICBmaWxsPSJ1cmwoI2ljb25Hb2xkKSIvPgoKICAgIDwhLS0gR29sZGVuLVllbGxvdyBLZXkgUGVuZGFudCAtLT4KICAgIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDEyOCwgMTgwKSI+CiAgICAgIDxyZWN0IHg9Ii0zLjUiIHk9Ii02IiB3aWR0aD0iNyIgaGVpZ2h0PSIyMiIgcng9IjMiIGZpbGw9InVybCgjaWNvbkdvbGQpIi8+CiAgICAgIDxwYXRoIGQ9Ik0zLjUgNiBIMTAgVjEwLjUgSDMuNSBNMy41IDEyLjUgSDguNSBWMTUuNSBIMy41IiBmaWxsPSJ1cmwoI2ljb25Hb2xkKSIvPgogICAgICA8Y2lyY2xlIGN4PSIwIiBjeT0iLTciIHI9IjkuNSIgZmlsbD0idXJsKCNpY29uR29sZCkiLz4KICAgICAgPGNpcmNsZSBjeD0iMCIgY3k9Ii03IiByPSIzLjYiIGZpbGw9IiMxODE4MUEiLz4KICAgIDwvZz4KICA8L2c+Cjwvc3ZnPg==" />
+  <link id="appAppleIcon" rel="apple-touch-icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMjU2IiB3aWR0aD0iMjU2IiBoZWlnaHQ9IjI1NiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJOZWtvUGFzcyBJY29uIj4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iaWNvbkdvbGQiIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iI0ZGRTA2NiIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjYwJSIgc3RvcC1jb2xvcj0iI0Y0QjQwMCIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiNEOTkwMDAiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9Imljb25GdXIiIHgxPSIwIiB5MT0iMCIgeDI9IjAiIHkyPSIxIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iI0ZGRkZGRiIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiNFRkVERTciLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgoKICA8IS0tIFJlZmluZWQgd2FybSBvZmYtd2hpdGUgcm91bmRlZCBzcXVhcmUgYmFzZSAtLT4KICA8cmVjdCB3aWR0aD0iMjU2IiBoZWlnaHQ9IjI1NiIgcng9IjU2IiBmaWxsPSIjRjZGNUYwIi8+CgogIDwhLS0gTWluaW1hbGlzdCBvYnNpZGlhbiBzaGllbGQgc2lsaG91ZXR0ZSAoc2FtZSBjb25jZXB0IGFzIGJlZm9yZSkgLS0+CiAgPHBhdGggZD0iTTEyOCAzMCBMMjA0IDU4IEMyMDQgMTI4LCAxODQgMTg4LCAxMjggMjI2IEM3MiAxODgsIDUyIDEyOCwgNTIgNTggWiIKICAgIGZpbGw9IiMxODE4MUEiLz4KCiAgPCEtLSBXaGl0ZSBKYXBhbmVzZSBDYXQgSGVhZCBpbnNpZGUgc2hpZWxkIC0tPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDAsIDYpIj4KICAgIDwhLS0gTGVmdCBFYXIgLS0+CiAgICA8cGF0aCBkPSJNODQgMTAyIEw3OCA1OCBDNzcgNTIsIDg0IDQ5LCA4OSA1MyBMMTE0IDczIFoiIGZpbGw9IiNGRkZGRkYiLz4KICAgIDxwYXRoIGQ9Ik04OCA5NCBMODUgNjUgTDEwNSA3OSBaIiBmaWxsPSIjRjZCOEIwIi8+CiAgICA8IS0tIFJpZ2h0IEVhciAtLT4KICAgIDxwYXRoIGQ9Ik0xNzIgMTAyIEwxNzggNTggQzE3OSA1MiwgMTcyIDQ5LCAxNjcgNTMgTDE0MiA3MyBaIiBmaWxsPSIjRkZGRkZGIi8+CiAgICA8cGF0aCBkPSJNMTY4IDk0IEwxNzEgNjUgTDE1MSA3OSBaIiBmaWxsPSIjRjZCOEIwIi8+CgogICAgPCEtLSBIZWFkIC0tPgogICAgPHBhdGggZD0iTTEyOCA2OSBDOTIgNjksIDcyIDkwLCA3MiAxMTcgQzcyIDE0MiwgOTQgMTU5LCAxMjggMTU5IEMxNjIgMTU5LCAxODQgMTQyLCAxODQgMTE3IEMxODQgOTAsIDE2NCA2OSwgMTI4IDY5IFoiCiAgICAgIGZpbGw9InVybCgjaWNvbkZ1cikiLz4KCiAgICA8IS0tIFJvc3kgY2hlZWtzIC0tPgogICAgPGVsbGlwc2UgY3g9Ijk0IiBjeT0iMTI3IiByeD0iOCIgcnk9IjQuNSIgZmlsbD0iI0Y4QzJCQyIgZmlsbC1vcGFjaXR5PSIwLjciLz4KICAgIDxlbGxpcHNlIGN4PSIxNjIiIGN5PSIxMjciIHJ4PSI4IiByeT0iNC41IiBmaWxsPSIjRjhDMkJDIiBmaWxsLW9wYWNpdHk9IjAuNyIvPgoKICAgIDwhLS0gRXllcyAtLT4KICAgIDxjaXJjbGUgY3g9IjEwNiIgY3k9IjExNCIgcj0iNS44IiBmaWxsPSIjMTgxODFBIi8+CiAgICA8Y2lyY2xlIGN4PSIxMDQuMiIgY3k9IjExMiIgcj0iMS45IiBmaWxsPSIjRkZGRkZGIi8+CiAgICA8Y2lyY2xlIGN4PSIxNTAiIGN5PSIxMTQiIHI9IjUuOCIgZmlsbD0iIzE4MTgxQSIvPgogICAgPGNpcmNsZSBjeD0iMTQ4LjIiIGN5PSIxMTIiIHI9IjEuOSIgZmlsbD0iI0ZGRkZGRiIvPgoKICAgIDwhLS0gTm9zZSAmIGdlbnRsZSBzbWlsZSAtLT4KICAgIDxwYXRoIGQ9Ik0xMjMuNSAxMjMgQzEyMy41IDEyMC44LCAxMzIuNSAxMjAuOCwgMTMyLjUgMTIzIEMxMzIuNSAxMjUuNSwgMTI5LjIgMTI4LCAxMjggMTI4IEMxMjYuOCAxMjgsIDEyMy41IDEyNS41LCAxMjMuNSAxMjMgWiIgZmlsbD0iIzE4MTgxQSIvPgogICAgPHBhdGggZD0iTTEyOCAxMjggQzEyOCAxMzMsIDEyMiAxMzUsIDExOCAxMzIuNSBNMTI4IDEyOCBDMTI4IDEzMywgMTM0IDEzNSwgMTM4IDEzMi41IgogICAgICBmaWxsPSJub25lIiBzdHJva2U9IiMxODE4MUEiIHN0cm9rZS13aWR0aD0iMy42IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KCiAgICA8IS0tIFllbGxvdyBDb2xsYXIgQmFuZCAtLT4KICAgIDxwYXRoIGQ9Ik05MCAxNTEgQzEwNCAxNjIsIDE1MiAxNjIsIDE2NiAxNTEgTDE2OCAxNjIgQzE1MSAxNzQsIDEwNSAxNzQsIDg4IDE2MiBaIgogICAgICBmaWxsPSJ1cmwoI2ljb25Hb2xkKSIvPgoKICAgIDwhLS0gR29sZGVuLVllbGxvdyBLZXkgUGVuZGFudCAtLT4KICAgIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDEyOCwgMTgwKSI+CiAgICAgIDxyZWN0IHg9Ii0zLjUiIHk9Ii02IiB3aWR0aD0iNyIgaGVpZ2h0PSIyMiIgcng9IjMiIGZpbGw9InVybCgjaWNvbkdvbGQpIi8+CiAgICAgIDxwYXRoIGQ9Ik0zLjUgNiBIMTAgVjEwLjUgSDMuNSBNMy41IDEyLjUgSDguNSBWMTUuNSBIMy41IiBmaWxsPSJ1cmwoI2ljb25Hb2xkKSIvPgogICAgICA8Y2lyY2xlIGN4PSIwIiBjeT0iLTciIHI9IjkuNSIgZmlsbD0idXJsKCNpY29uR29sZCkiLz4KICAgICAgPGNpcmNsZSBjeD0iMCIgY3k9Ii03IiByPSIzLjYiIGZpbGw9IiMxODE4MUEiLz4KICAgIDwvZz4KICA8L2c+Cjwvc3ZnPg==" />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'ui-sans-serif', 'system-ui', '-apple-system', 'sans-serif'],
+            mono: ['ui-monospace', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', 'monospace']
+          }
+        }
+      }
+    };
+  </script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
+  <style>
+    :root { color-scheme: light dark; }
+    body {
+      background-color: #f6f6f4;
+      color: #141413;
+      font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+      -webkit-font-smoothing: antialiased;
+    }
+    .dark body {
+      background-color: #0b0b0c;
+      color: #f4f4f2;
+    }
+    .surface-card {
+      background-color: #ffffff;
+      border: 1px solid rgba(20, 20, 19, 0.07);
+      box-shadow: 0 1px 2px rgba(20, 20, 19, 0.03);
+    }
+    .surface-card:hover {
+      border-color: rgba(20, 20, 19, 0.14);
+      box-shadow: 0 6px 20px -10px rgba(20, 20, 19, 0.12);
+    }
+    .dark .surface-card {
+      background-color: #131315;
+      border: 1px solid rgba(255, 255, 255, 0.07);
+      box-shadow: none;
+    }
+    .dark .surface-card:hover {
+      background-color: #17171a;
+      border-color: rgba(255, 255, 255, 0.15);
+    }
+    .privacy-blurred {
+      filter: blur(6px);
+      user-select: none;
+      transition: filter 0.2s ease;
+    }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(8px) scale(0.99); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+    @keyframes shakeX {
+      0%, 100% { transform: translateX(0); }
+      20%, 60% { transform: translateX(-6px); }
+      40%, 80% { transform: translateX(6px); }
+    }
+    .animate-modal {
+      animation: fadeUp 0.18s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    .animate-shake {
+      animation: shakeX 0.32s ease;
+    }
+    .pin-digit-input { caret-color: transparent; }
+    .hairline-b { border-bottom: 1px solid rgba(20, 20, 19, 0.07); }
+    .dark .hairline-b { border-bottom: 1px solid rgba(255, 255, 255, 0.07); }
+    .hairline-t { border-top: 1px solid rgba(20, 20, 19, 0.07); }
+    .dark .hairline-t { border-top: 1px solid rgba(255, 255, 255, 0.07); }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-zinc-900 selection:text-white dark:selection:bg-white dark:selection:text-zinc-900">
+
+  <!-- Optional App Lock Screen Overlay -->
+  <div id="lockScreenOverlay" class="hidden fixed inset-0 z-[100] bg-[#f6f6f4] dark:bg-[#0b0b0c] flex flex-col items-center justify-center p-6">
+    <div class="w-full max-w-xs text-center space-y-6 animate-modal">
+      <div class="flex flex-col items-center gap-3">
+        <img id="lockScreenLogo" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMjU2IiB3aWR0aD0iMjU2IiBoZWlnaHQ9IjI1NiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJOZWtvUGFzcyBJY29uIj4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iaWNvbkdvbGQiIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iI0ZGRTA2NiIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjYwJSIgc3RvcC1jb2xvcj0iI0Y0QjQwMCIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiNEOTkwMDAiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9Imljb25GdXIiIHgxPSIwIiB5MT0iMCIgeDI9IjAiIHkyPSIxIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iI0ZGRkZGRiIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiNFRkVERTciLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgoKICA8IS0tIFJlZmluZWQgd2FybSBvZmYtd2hpdGUgcm91bmRlZCBzcXVhcmUgYmFzZSAtLT4KICA8cmVjdCB3aWR0aD0iMjU2IiBoZWlnaHQ9IjI1NiIgcng9IjU2IiBmaWxsPSIjRjZGNUYwIi8+CgogIDwhLS0gTWluaW1hbGlzdCBvYnNpZGlhbiBzaGllbGQgc2lsaG91ZXR0ZSAoc2FtZSBjb25jZXB0IGFzIGJlZm9yZSkgLS0+CiAgPHBhdGggZD0iTTEyOCAzMCBMMjA0IDU4IEMyMDQgMTI4LCAxODQgMTg4LCAxMjggMjI2IEM3MiAxODgsIDUyIDEyOCwgNTIgNTggWiIKICAgIGZpbGw9IiMxODE4MUEiLz4KCiAgPCEtLSBXaGl0ZSBKYXBhbmVzZSBDYXQgSGVhZCBpbnNpZGUgc2hpZWxkIC0tPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDAsIDYpIj4KICAgIDwhLS0gTGVmdCBFYXIgLS0+CiAgICA8cGF0aCBkPSJNODQgMTAyIEw3OCA1OCBDNzcgNTIsIDg0IDQ5LCA4OSA1MyBMMTE0IDczIFoiIGZpbGw9IiNGRkZGRkYiLz4KICAgIDxwYXRoIGQ9Ik04OCA5NCBMODUgNjUgTDEwNSA3OSBaIiBmaWxsPSIjRjZCOEIwIi8+CiAgICA8IS0tIFJpZ2h0IEVhciAtLT4KICAgIDxwYXRoIGQ9Ik0xNzIgMTAyIEwxNzggNTggQzE3OSA1MiwgMTcyIDQ5LCAxNjcgNTMgTDE0MiA3MyBaIiBmaWxsPSIjRkZGRkZGIi8+CiAgICA8cGF0aCBkPSJNMTY4IDk0IEwxNzEgNjUgTDE1MSA3OSBaIiBmaWxsPSIjRjZCOEIwIi8+CgogICAgPCEtLSBIZWFkIC0tPgogICAgPHBhdGggZD0iTTEyOCA2OSBDOTIgNjksIDcyIDkwLCA3MiAxMTcgQzcyIDE0MiwgOTQgMTU5LCAxMjggMTU5IEMxNjIgMTU5LCAxODQgMTQyLCAxODQgMTE3IEMxODQgOTAsIDE2NCA2OSwgMTI4IDY5IFoiCiAgICAgIGZpbGw9InVybCgjaWNvbkZ1cikiLz4KCiAgICA8IS0tIFJvc3kgY2hlZWtzIC0tPgogICAgPGVsbGlwc2UgY3g9Ijk0IiBjeT0iMTI3IiByeD0iOCIgcnk9IjQuNSIgZmlsbD0iI0Y4QzJCQyIgZmlsbC1vcGFjaXR5PSIwLjciLz4KICAgIDxlbGxpcHNlIGN4PSIxNjIiIGN5PSIxMjciIHJ4PSI4IiByeT0iNC41IiBmaWxsPSIjRjhDMkJDIiBmaWxsLW9wYWNpdHk9IjAuNyIvPgoKICAgIDwhLS0gRXllcyAtLT4KICAgIDxjaXJjbGUgY3g9IjEwNiIgY3k9IjExNCIgcj0iNS44IiBmaWxsPSIjMTgxODFBIi8+CiAgICA8Y2lyY2xlIGN4PSIxMDQuMiIgY3k9IjExMiIgcj0iMS45IiBmaWxsPSIjRkZGRkZGIi8+CiAgICA8Y2lyY2xlIGN4PSIxNTAiIGN5PSIxMTQiIHI9IjUuOCIgZmlsbD0iIzE4MTgxQSIvPgogICAgPGNpcmNsZSBjeD0iMTQ4LjIiIGN5PSIxMTIiIHI9IjEuOSIgZmlsbD0iI0ZGRkZGRiIvPgoKICAgIDwhLS0gTm9zZSAmIGdlbnRsZSBzbWlsZSAtLT4KICAgIDxwYXRoIGQ9Ik0xMjMuNSAxMjMgQzEyMy41IDEyMC44LCAxMzIuNSAxMjAuOCwgMTMyLjUgMTIzIEMxMzIuNSAxMjUuNSwgMTI5LjIgMTI4LCAxMjggMTI4IEMxMjYuOCAxMjgsIDEyMy41IDEyNS41LCAxMjMuNSAxMjMgWiIgZmlsbD0iIzE4MTgxQSIvPgogICAgPHBhdGggZD0iTTEyOCAxMjggQzEyOCAxMzMsIDEyMiAxMzUsIDExOCAxMzIuNSBNMTI4IDEyOCBDMTI4IDEzMywgMTM0IDEzNSwgMTM4IDEzMi41IgogICAgICBmaWxsPSJub25lIiBzdHJva2U9IiMxODE4MUEiIHN0cm9rZS13aWR0aD0iMy42IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KCiAgICA8IS0tIFllbGxvdyBDb2xsYXIgQmFuZCAtLT4KICAgIDxwYXRoIGQ9Ik05MCAxNTEgQzEwNCAxNjIsIDE1MiAxNjIsIDE2NiAxNTEgTDE2OCAxNjIgQzE1MSAxNzQsIDEwNSAxNzQsIDg4IDE2MiBaIgogICAgICBmaWxsPSJ1cmwoI2ljb25Hb2xkKSIvPgoKICAgIDwhLS0gR29sZGVuLVllbGxvdyBLZXkgUGVuZGFudCAtLT4KICAgIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDEyOCwgMTgwKSI+CiAgICAgIDxyZWN0IHg9Ii0zLjUiIHk9Ii02IiB3aWR0aD0iNyIgaGVpZ2h0PSIyMiIgcng9IjMiIGZpbGw9InVybCgjaWNvbkdvbGQpIi8+CiAgICAgIDxwYXRoIGQ9Ik0zLjUgNiBIMTAgVjEwLjUgSDMuNSBNMy41IDEyLjUgSDguNSBWMTUuNSBIMy41IiBmaWxsPSJ1cmwoI2ljb25Hb2xkKSIvPgogICAgICA8Y2lyY2xlIGN4PSIwIiBjeT0iLTciIHI9IjkuNSIgZmlsbD0idXJsKCNpY29uR29sZCkiLz4KICAgICAgPGNpcmNsZSBjeD0iMCIgY3k9Ii03IiByPSIzLjYiIGZpbGw9IiMxODE4MUEiLz4KICAgIDwvZz4KICA8L2c+Cjwvc3ZnPg==" alt="NekoPass"
+          class="w-16 h-16 rounded-2xl object-cover ring-1 ring-black/10 dark:ring-white/10 shadow-sm" />
+        <div>
+          <h2 class="text-[18px] font-semibold tracking-tight">NekoPass Terkunci</h2>
+          <p class="text-[12px] text-zinc-500 dark:text-zinc-400 mt-0.5">Masukkan PIN untuk membuka</p>
+        </div>
+      </div>
+
+      <div id="lockPinDots" class="flex items-center justify-center gap-3 py-1"></div>
+      <p id="lockErrorText" class="hidden text-[12px] text-rose-500 font-medium">PIN salah, coba lagi.</p>
+
+      <div class="grid grid-cols-3 gap-2.5 max-w-[240px] mx-auto pt-1">
+        <button type="button" data-numpad="1" class="h-14 rounded-2xl surface-card text-[18px] font-medium active:scale-95 transition">1</button>
+        <button type="button" data-numpad="2" class="h-14 rounded-2xl surface-card text-[18px] font-medium active:scale-95 transition">2</button>
+        <button type="button" data-numpad="3" class="h-14 rounded-2xl surface-card text-[18px] font-medium active:scale-95 transition">3</button>
+        <button type="button" data-numpad="4" class="h-14 rounded-2xl surface-card text-[18px] font-medium active:scale-95 transition">4</button>
+        <button type="button" data-numpad="5" class="h-14 rounded-2xl surface-card text-[18px] font-medium active:scale-95 transition">5</button>
+        <button type="button" data-numpad="6" class="h-14 rounded-2xl surface-card text-[18px] font-medium active:scale-95 transition">6</button>
+        <button type="button" data-numpad="7" class="h-14 rounded-2xl surface-card text-[18px] font-medium active:scale-95 transition">7</button>
+        <button type="button" data-numpad="8" class="h-14 rounded-2xl surface-card text-[18px] font-medium active:scale-95 transition">8</button>
+        <button type="button" data-numpad="9" class="h-14 rounded-2xl surface-card text-[18px] font-medium active:scale-95 transition">9</button>
+        <button type="button" data-numpad="clear" class="h-14 rounded-2xl text-[12px] font-medium text-zinc-400 hover:text-zinc-700 dark:hover:text-zinc-200 transition">Hapus</button>
+        <button type="button" data-numpad="0" class="h-14 rounded-2xl surface-card text-[18px] font-medium active:scale-95 transition">0</button>
+        <button type="button" data-numpad="back" aria-label="Backspace" class="h-14 rounded-2xl flex items-center justify-center text-zinc-500 hover:text-zinc-900 dark:hover:text-white transition">
+          <i data-lucide="delete" class="w-5 h-5"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Top Navigation -->
+  <header class="sticky top-0 z-30 backdrop-blur-md bg-[#f6f6f4]/80 dark:bg-[#0b0b0c]/80 hairline-b">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+      <!-- Brand -->
+      <div class="flex items-center gap-3 min-w-0">
+        <img id="appHeaderLogo" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMjU2IiB3aWR0aD0iMjU2IiBoZWlnaHQ9IjI1NiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJOZWtvUGFzcyBJY29uIj4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iaWNvbkdvbGQiIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iI0ZGRTA2NiIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjYwJSIgc3RvcC1jb2xvcj0iI0Y0QjQwMCIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiNEOTkwMDAiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9Imljb25GdXIiIHgxPSIwIiB5MT0iMCIgeDI9IjAiIHkyPSIxIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iI0ZGRkZGRiIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiNFRkVERTciLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgoKICA8IS0tIFJlZmluZWQgd2FybSBvZmYtd2hpdGUgcm91bmRlZCBzcXVhcmUgYmFzZSAtLT4KICA8cmVjdCB3aWR0aD0iMjU2IiBoZWlnaHQ9IjI1NiIgcng9IjU2IiBmaWxsPSIjRjZGNUYwIi8+CgogIDwhLS0gTWluaW1hbGlzdCBvYnNpZGlhbiBzaGllbGQgc2lsaG91ZXR0ZSAoc2FtZSBjb25jZXB0IGFzIGJlZm9yZSkgLS0+CiAgPHBhdGggZD0iTTEyOCAzMCBMMjA0IDU4IEMyMDQgMTI4LCAxODQgMTg4LCAxMjggMjI2IEM3MiAxODgsIDUyIDEyOCwgNTIgNTggWiIKICAgIGZpbGw9IiMxODE4MUEiLz4KCiAgPCEtLSBXaGl0ZSBKYXBhbmVzZSBDYXQgSGVhZCBpbnNpZGUgc2hpZWxkIC0tPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDAsIDYpIj4KICAgIDwhLS0gTGVmdCBFYXIgLS0+CiAgICA8cGF0aCBkPSJNODQgMTAyIEw3OCA1OCBDNzcgNTIsIDg0IDQ5LCA4OSA1MyBMMTE0IDczIFoiIGZpbGw9IiNGRkZGRkYiLz4KICAgIDxwYXRoIGQ9Ik04OCA5NCBMODUgNjUgTDEwNSA3OSBaIiBmaWxsPSIjRjZCOEIwIi8+CiAgICA8IS0tIFJpZ2h0IEVhciAtLT4KICAgIDxwYXRoIGQ9Ik0xNzIgMTAyIEwxNzggNTggQzE3OSA1MiwgMTcyIDQ5LCAxNjcgNTMgTDE0MiA3MyBaIiBmaWxsPSIjRkZGRkZGIi8+CiAgICA8cGF0aCBkPSJNMTY4IDk0IEwxNzEgNjUgTDE1MSA3OSBaIiBmaWxsPSIjRjZCOEIwIi8+CgogICAgPCEtLSBIZWFkIC0tPgogICAgPHBhdGggZD0iTTEyOCA2OSBDOTIgNjksIDcyIDkwLCA3MiAxMTcgQzcyIDE0MiwgOTQgMTU5LCAxMjggMTU5IEMxNjIgMTU5LCAxODQgMTQyLCAxODQgMTE3IEMxODQgOTAsIDE2NCA2OSwgMTI4IDY5IFoiCiAgICAgIGZpbGw9InVybCgjaWNvbkZ1cikiLz4KCiAgICA8IS0tIFJvc3kgY2hlZWtzIC0tPgogICAgPGVsbGlwc2UgY3g9Ijk0IiBjeT0iMTI3IiByeD0iOCIgcnk9IjQuNSIgZmlsbD0iI0Y4QzJCQyIgZmlsbC1vcGFjaXR5PSIwLjciLz4KICAgIDxlbGxpcHNlIGN4PSIxNjIiIGN5PSIxMjciIHJ4PSI4IiByeT0iNC41IiBmaWxsPSIjRjhDMkJDIiBmaWxsLW9wYWNpdHk9IjAuNyIvPgoKICAgIDwhLS0gRXllcyAtLT4KICAgIDxjaXJjbGUgY3g9IjEwNiIgY3k9IjExNCIgcj0iNS44IiBmaWxsPSIjMTgxODFBIi8+CiAgICA8Y2lyY2xlIGN4PSIxMDQuMiIgY3k9IjExMiIgcj0iMS45IiBmaWxsPSIjRkZGRkZGIi8+CiAgICA8Y2lyY2xlIGN4PSIxNTAiIGN5PSIxMTQiIHI9IjUuOCIgZmlsbD0iIzE4MTgxQSIvPgogICAgPGNpcmNsZSBjeD0iMTQ4LjIiIGN5PSIxMTIiIHI9IjEuOSIgZmlsbD0iI0ZGRkZGRiIvPgoKICAgIDwhLS0gTm9zZSAmIGdlbnRsZSBzbWlsZSAtLT4KICAgIDxwYXRoIGQ9Ik0xMjMuNSAxMjMgQzEyMy41IDEyMC44LCAxMzIuNSAxMjAuOCwgMTMyLjUgMTIzIEMxMzIuNSAxMjUuNSwgMTI5LjIgMTI4LCAxMjggMTI4IEMxMjYuOCAxMjgsIDEyMy41IDEyNS41LCAxMjMuNSAxMjMgWiIgZmlsbD0iIzE4MTgxQSIvPgogICAgPHBhdGggZD0iTTEyOCAxMjggQzEyOCAxMzMsIDEyMiAxMzUsIDExOCAxMzIuNSBNMTI4IDEyOCBDMTI4IDEzMywgMTM0IDEzNSwgMTM4IDEzMi41IgogICAgICBmaWxsPSJub25lIiBzdHJva2U9IiMxODE4MUEiIHN0cm9rZS13aWR0aD0iMy42IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KCiAgICA8IS0tIFllbGxvdyBDb2xsYXIgQmFuZCAtLT4KICAgIDxwYXRoIGQ9Ik05MCAxNTEgQzEwNCAxNjIsIDE1MiAxNjIsIDE2NiAxNTEgTDE2OCAxNjIgQzE1MSAxNzQsIDEwNSAxNzQsIDg4IDE2MiBaIgogICAgICBmaWxsPSJ1cmwoI2ljb25Hb2xkKSIvPgoKICAgIDwhLS0gR29sZGVuLVllbGxvdyBLZXkgUGVuZGFudCAtLT4KICAgIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDEyOCwgMTgwKSI+CiAgICAgIDxyZWN0IHg9Ii0zLjUiIHk9Ii02IiB3aWR0aD0iNyIgaGVpZ2h0PSIyMiIgcng9IjMiIGZpbGw9InVybCgjaWNvbkdvbGQpIi8+CiAgICAgIDxwYXRoIGQ9Ik0zLjUgNiBIMTAgVjEwLjUgSDMuNSBNMy41IDEyLjUgSDguNSBWMTUuNSBIMy41IiBmaWxsPSJ1cmwoI2ljb25Hb2xkKSIvPgogICAgICA8Y2lyY2xlIGN4PSIwIiBjeT0iLTciIHI9IjkuNSIgZmlsbD0idXJsKCNpY29uR29sZCkiLz4KICAgICAgPGNpcmNsZSBjeD0iMCIgY3k9Ii03IiByPSIzLjYiIGZpbGw9IiMxODE4MUEiLz4KICAgIDwvZz4KICA8L2c+Cjwvc3ZnPg==" alt="Logo NekoPass"
+          class="w-9 h-9 rounded-xl object-cover ring-1 ring-black/10 dark:ring-white/10 shrink-0" />
+        <div class="min-w-0">
+          <div class="flex items-center gap-2">
+            <h1 class="text-[15px] font-semibold tracking-tight leading-none truncate">NekoPass</h1>
+            <span class="px-1.5 py-0.5 rounded-md text-[10px] font-medium bg-[#d94f3d]/10 text-[#c9412f] dark:bg-[#e05a47]/15 dark:text-[#f07d6d] leading-none">猫</span>
+          </div>
+          <div class="flex items-center gap-1.5 mt-1 text-[11px] text-zinc-500 dark:text-zinc-400 leading-none">
+            <span class="w-1.5 h-1.5 rounded-full bg-[#d94f3d] shrink-0"></span>
+            <span class="truncate">Side Client</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Actions -->
+      <div class="flex items-center gap-1.5 shrink-0">
+        <button id="btnQuickLock" type="button" title="Kunci Layar Sekarang" aria-label="Kunci Layar"
+          class="hidden w-9 h-9 rounded-xl items-center justify-center text-zinc-500 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-100 hover:bg-black/[0.04] dark:hover:bg-white/[0.06] transition">
+          <i data-lucide="lock" class="w-4 h-4"></i>
+        </button>
+
+        <button id="btnPrivacyBlur" type="button" title="Mode Privasi (Blur)" aria-label="Mode Privasi"
+          class="w-9 h-9 rounded-xl flex items-center justify-center text-zinc-500 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-100 hover:bg-black/[0.04] dark:hover:bg-white/[0.06] transition">
+          <i data-lucide="eye-off" class="w-4 h-4"></i>
+        </button>
+
+        <!-- Unified Menu Dropdown -->
+        <div class="relative">
+          <button id="btnHeaderMenu" type="button" title="Menu" aria-label="Menu"
+            class="w-9 h-9 rounded-xl flex items-center justify-center text-zinc-500 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-100 hover:bg-black/[0.04] dark:hover:bg-white/[0.06] transition">
+            <i data-lucide="more-horizontal" class="w-4 h-4"></i>
+          </button>
+
+          <div id="headerMenuDropdown"
+            class="hidden absolute right-0 mt-2 w-64 rounded-2xl bg-white dark:bg-[#161618] border border-black/[0.08] dark:border-white/[0.09] shadow-xl shadow-black/10 dark:shadow-black/50 p-1.5 z-50 animate-modal">
+            <button id="btnOpenGenerator" type="button"
+              class="w-full flex items-center gap-2.5 px-3 py-2 rounded-xl text-[13px] text-zinc-700 dark:text-zinc-200 hover:bg-zinc-100 dark:hover:bg-white/[0.06] transition text-left">
+              <i data-lucide="key-round" class="w-4 h-4 text-zinc-400"></i>
+              <span>Generator Password</span>
+            </button>
+            <button id="btnOpenAudit" type="button"
+              class="w-full flex items-center justify-between gap-2.5 px-3 py-2 rounded-xl text-[13px] text-zinc-700 dark:text-zinc-200 hover:bg-zinc-100 dark:hover:bg-white/[0.06] transition text-left">
+              <span class="flex items-center gap-2.5">
+                <i data-lucide="shield-check" class="w-4 h-4 text-zinc-400"></i>
+                <span>Audit Keamanan</span>
+              </span>
+              <span id="auditBadgeDot" class="hidden w-2 h-2 rounded-full bg-amber-500"></span>
+            </button>
+            <button id="btnOpenLockSettings" type="button"
+              class="w-full flex items-center justify-between gap-2.5 px-3 py-2 rounded-xl text-[13px] text-zinc-700 dark:text-zinc-200 hover:bg-zinc-100 dark:hover:bg-white/[0.06] transition text-left">
+              <span class="flex items-center gap-2.5">
+                <i data-lucide="lock" class="w-4 h-4 text-zinc-400"></i>
+                <span>Kunci Layar (PIN)</span>
+              </span>
+              <span id="lockStatusBadge" class="text-[10px] font-medium text-zinc-400">Mati</span>
+            </button>
+            <button id="btnThemeToggle" type="button"
+              class="w-full flex items-center justify-between gap-2.5 px-3 py-2 rounded-xl text-[13px] text-zinc-700 dark:text-zinc-200 hover:bg-zinc-100 dark:hover:bg-white/[0.06] transition text-left">
+              <span class="flex items-center gap-2.5">
+                <i id="iconThemeMenu" data-lucide="moon" class="w-4 h-4 text-zinc-400"></i>
+                <span id="labelThemeMenu">Mode Gelap</span>
+              </span>
+            </button>
+
+            <div class="my-1.5 h-px bg-black/[0.06] dark:bg-white/[0.07]"></div>
+            <div class="px-3 py-1 flex items-center justify-between">
+              <span class="text-[10px] font-medium uppercase tracking-wider text-zinc-400">Cadangan Data</span>
+              <span id="storageModeTag" class="text-[9px] font-mono text-zinc-400">IDB</span>
+            </div>
+
+            <button id="btnOpenBackupHistory" type="button"
+              class="w-full flex items-center justify-between gap-2 px-3 py-2 rounded-xl text-[12px] bg-zinc-50 dark:bg-white/[0.04] hover:bg-zinc-100 dark:hover:bg-white/[0.08] transition text-left mb-1">
+              <span class="flex items-center gap-2 min-w-0">
+                <i data-lucide="history" class="w-3.5 h-3.5 text-[#d94f3d] shrink-0"></i>
+                <span class="truncate text-zinc-600 dark:text-zinc-300" id="menuLastBackupText">Backup: Belum pernah</span>
+              </span>
+              <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-zinc-400 shrink-0"></i>
+            </button>
+
+            <button id="btnExportJson" type="button"
+              class="w-full flex items-center gap-2.5 px-3 py-2 rounded-xl text-[13px] text-zinc-700 dark:text-zinc-200 hover:bg-zinc-100 dark:hover:bg-white/[0.06] transition text-left">
+              <i data-lucide="download" class="w-4 h-4 text-zinc-400"></i>
+              <span>Ekspor Backup (.json)</span>
+            </button>
+            <button id="btnExportExcel" type="button"
+              class="w-full flex items-center gap-2.5 px-3 py-2 rounded-xl text-[13px] text-zinc-700 dark:text-zinc-200 hover:bg-zinc-100 dark:hover:bg-white/[0.06] transition text-left">
+              <i data-lucide="table" class="w-4 h-4 text-zinc-400"></i>
+              <span>Ekspor Excel (.xlsx)</span>
+            </button>
+            <button id="btnImportTrigger" type="button"
+              class="w-full flex items-center gap-2.5 px-3 py-2 rounded-xl text-[13px] text-zinc-700 dark:text-zinc-200 hover:bg-zinc-100 dark:hover:bg-white/[0.06] transition text-left">
+              <i data-lucide="upload" class="w-4 h-4 text-zinc-400"></i>
+              <span>Impor (.json / .csv)</span>
+            </button>
+            <input id="inputImportFile" type="file" accept=".json,.csv,application/json,text/csv" class="hidden" />
+
+
+          </div>
+        </div>
+
+        <!-- Primary Add Button (Desktop) -->
+        <button id="btnAddNewDesktop" type="button"
+          class="hidden sm:inline-flex items-center gap-1.5 ml-1 px-3.5 h-9 rounded-xl text-[13px] font-medium bg-[#141413] dark:bg-[#f4f4f2] text-white dark:text-[#141413] hover:opacity-90 active:scale-[0.98] transition">
+          <i data-lucide="plus" class="w-4 h-4"></i>
+          <span>Tambah</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="flex-1 w-full max-w-4xl mx-auto px-4 sm:px-6 pt-7 pb-24 sm:pb-12">
+    <!-- Dashboard (Welcome Banner + 3 Stats Only) -->
+    <section id="dashboardSection" class="mb-7 space-y-3">
+      <!-- Welcome Banner -->
+      <div class="surface-card rounded-3xl px-5 py-4 sm:px-7 sm:py-5 flex items-center justify-between gap-4 overflow-hidden">
+        <div class="min-w-0 space-y-1">
+          <div class="inline-flex items-center gap-1.5 text-[11px] font-medium text-[#c9412f] dark:text-[#f07d6d]">
+            <span>ようこそ</span>
+            <span class="w-1 h-1 rounded-full bg-[#d94f3d]/60"></span>
+            <span>NekoPass</span>
+          </div>
+          <h2 class="text-[18px] sm:text-[21px] font-semibold tracking-tight leading-snug">
+            Selamat datang di NekoPass
+          </h2>
+          <p class="text-[12px] sm:text-[13px] text-zinc-500 dark:text-zinc-400 leading-relaxed max-w-md">
+            Brankas pribadi minimalis yang tersimpan aman langsung di perangkat Anda.
+          </p>
+        </div>
+        <div id="welcomeCatWrap" class="w-28 h-24 sm:w-32 sm:h-28 shrink-0 flex items-center justify-center">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 220" class="w-full h-full object-contain" role="img" aria-label="Maskot NekoPass melambai">
+  <defs>
+    <linearGradient id="bnGold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFE066"/>
+      <stop offset="55%" stop-color="#F4B400"/>
+      <stop offset="100%" stop-color="#D99000"/>
+    </linearGradient>
+    <linearGradient id="bnFur" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#EFECE6"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Subtle sparkles / floating accents -->
+  <g fill="#F4B400" opacity="0.85">
+    <path d="M40 52 L42.5 58 L48.5 60.5 L42.5 63 L40 69 L37.5 63 L31.5 60.5 L37.5 58 Z"/>
+    <circle cx="196" cy="48" r="3.5" fill="#F6B8B0"/>
+    <circle cx="206" cy="66" r="2.2" fill="#F4B400"/>
+  </g>
+
+  <!-- Ground shadow -->
+  <ellipse cx="120" cy="202" rx="56" ry="8" fill="#141413" fill-opacity="0.08"/>
+
+  <!-- Tail peeking behind right -->
+  <path d="M162 178 C194 176, 206 150, 192 132 C186 125, 175 130, 178 139 C181 147, 187 156, 165 162"
+    fill="#FFFFFF" stroke="#1E1E20" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Body -->
+  <path d="M84 140 C75 156, 73 182, 82 194 C89 201, 102 202, 120 202 C142 202, 156 200, 162 192 C170 180, 168 156, 158 140 Z"
+    fill="url(#bnFur)" stroke="#1E1E20" stroke-width="5.5" stroke-linejoin="round"/>
+
+  <!-- Resting left paw -->
+  <path d="M97 201 C96 189, 100 182, 108 182 C116 182, 119 189, 118 201"
+    fill="#FFFFFF" stroke="#1E1E20" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- Raised waving paw (maneki-neko welcome pose!) -->
+  <g transform="rotate(-14 166 130)">
+    <path d="M148 146 C158 138, 168 122, 172 104 C174 94, 188 94, 190 105 C192 122, 182 146, 162 162"
+      fill="#FFFFFF" stroke="#1E1E20" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Cute pink paw pad -->
+    <ellipse cx="180" cy="107" rx="5.5" ry="4.5" fill="#F6B8B0"/>
+    <circle cx="175" cy="99" r="1.8" fill="#F6B8B0"/>
+    <circle cx="180.5" cy="97.5" r="1.8" fill="#F6B8B0"/>
+    <circle cx="185.5" cy="99.5" r="1.8" fill="#F6B8B0"/>
+  </g>
+
+  <!-- Tilted Head (playful welcoming tilt) -->
+  <g transform="rotate(-5 118 102)">
+    <!-- Left Ear -->
+    <path d="M68 82 L61 36 C60 30, 67 27, 72 31 L101 54 Z"
+      fill="#FFFFFF" stroke="#1E1E20" stroke-width="5.5" stroke-linejoin="round"/>
+    <path d="M74 74 L71 45 L92 60 Z" fill="#F6B8B0"/>
+
+    <!-- Right Ear -->
+    <path d="M168 82 L175 36 C176 30, 169 27, 164 31 L135 54 Z"
+      fill="#FFFFFF" stroke="#1E1E20" stroke-width="5.5" stroke-linejoin="round"/>
+    <path d="M162 74 L165 45 L144 60 Z" fill="#F6B8B0"/>
+
+    <!-- Head shape -->
+    <path d="M118 51 C76 51, 52 75, 52 104 C52 132, 78 149, 118 149 C158 149, 184 132, 184 104 C184 75, 160 51, 118 51 Z"
+      fill="url(#bnFur)" stroke="#1E1E20" stroke-width="5.5" stroke-linejoin="round"/>
+
+    <!-- Cheeks -->
+    <ellipse cx="78" cy="115" rx="9" ry="5.5" fill="#F8C2BC" fill-opacity="0.78"/>
+    <ellipse cx="158" cy="115" rx="9" ry="5.5" fill="#F8C2BC" fill-opacity="0.78"/>
+
+    <!-- Happy smiling crescent eyes -->
+    <path d="M84 102 C87 94, 98 94, 101 102" fill="none" stroke="#1E1E20" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M135 102 C138 94, 149 94, 152 102" fill="none" stroke="#1E1E20" stroke-width="4.5" stroke-linecap="round"/>
+
+    <!-- Nose -->
+    <path d="M113 111 C113 108.5, 123 108.5, 123 111 C123 113.8, 119.3 116.5, 118 116.5 C116.7 116.5, 113 113.8, 113 111 Z" fill="#1E1E20"/>
+
+    <!-- Cheerful cat smile -->
+    <path d="M118 116.5 C118 122.5, 111.5 125, 107 121.5 M118 116.5 C118 122.5, 124.5 125, 129 121.5"
+      fill="none" stroke="#1E1E20" stroke-width="3.8" stroke-linecap="round"/>
+
+    <!-- Whiskers -->
+    <path d="M41 101 L61 104 M39 112 L60 111 M195 101 L175 104 M197 112 L176 111"
+      fill="none" stroke="#1E1E20" stroke-width="3.2" stroke-linecap="round"/>
+  </g>
+
+  <!-- Yellow Collar Band -->
+  <path d="M82 140 C96 151, 146 151, 159 140 C162 145, 162 151, 158 156 C142 166, 98 166, 83 156 C79 151, 79 145, 82 140 Z"
+    fill="url(#bnGold)" stroke="#1E1E20" stroke-width="4.8" stroke-linejoin="round"/>
+
+  <!-- Collar Ring + Swaying Golden Key Pendant -->
+  <g transform="translate(121, 161) rotate(8)">
+    <circle cx="0" cy="0" r="5" fill="#FFE066" stroke="#1E1E20" stroke-width="3.5"/>
+    <g transform="translate(0, 17)">
+      <rect x="-3.5" y="-7" width="7" height="22" rx="3" fill="url(#bnGold)" stroke="#1E1E20" stroke-width="3.5"/>
+      <path d="M3.5 6 H10 V10.5 H3.5 M3.5 12.5 H8.5 V15.5 H3.5" fill="url(#bnGold)" stroke="#1E1E20" stroke-width="2.8" stroke-linejoin="round"/>
+      <circle cx="0" cy="-8" r="9" fill="url(#bnGold)" stroke="#1E1E20" stroke-width="3.5"/>
+      <circle cx="0" cy="-8" r="3.4" fill="#FFFFFF" stroke="#1E1E20" stroke-width="2.2"/>
+    </g>
+  </g>
+</svg>
+        </div>
+      </div>
+
+      <!-- 3 Stats Only: Total Akun, Password, 2FA -->
+      <div class="grid grid-cols-3 gap-2.5 sm:gap-3">
+        <div class="surface-card rounded-2xl px-3.5 py-3.5 sm:px-4 sm:py-4">
+          <div class="flex items-center gap-1.5 text-[11px] text-zinc-500 dark:text-zinc-400">
+            <i data-lucide="layers" class="w-3.5 h-3.5 shrink-0"></i>
+            <span class="truncate">Jumlah Akun</span>
+          </div>
+          <div id="dashTotalAccounts" class="text-[22px] sm:text-[26px] font-semibold tracking-tight mt-1 leading-none">0</div>
+        </div>
+        <div class="surface-card rounded-2xl px-3.5 py-3.5 sm:px-4 sm:py-4">
+          <div class="flex items-center gap-1.5 text-[11px] text-zinc-500 dark:text-zinc-400">
+            <i data-lucide="key-round" class="w-3.5 h-3.5 shrink-0"></i>
+            <span class="truncate">Password</span>
+          </div>
+          <div id="dashWithPassword" class="text-[22px] sm:text-[26px] font-semibold tracking-tight mt-1 leading-none">0</div>
+        </div>
+        <div class="surface-card rounded-2xl px-3.5 py-3.5 sm:px-4 sm:py-4">
+          <div class="flex items-center gap-1.5 text-[11px] text-zinc-500 dark:text-zinc-400">
+            <i data-lucide="shield-check" class="w-3.5 h-3.5 shrink-0 text-[#d94f3d]"></i>
+            <span class="truncate">2FA</span>
+          </div>
+          <div id="dashWith2fa" class="text-[22px] sm:text-[26px] font-semibold tracking-tight mt-1 leading-none">0</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Minimal Filter Bar -->
+    <div class="flex items-center justify-between gap-3 mb-6">
+      <div id="labelFilterBar" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5 flex-1"></div>
+      <button id="btnToggleTrash" type="button" title="Sampah" aria-label="Sampah"
+        class="relative w-9 h-9 rounded-xl flex items-center justify-center border border-black/[0.07] dark:border-white/[0.08] bg-white dark:bg-[#131315] text-zinc-500 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-100 transition shrink-0">
+        <i data-lucide="trash-2" class="w-4 h-4"></i>
+        <span id="trashDot" class="hidden absolute top-1.5 right-1.5 w-1.5 h-1.5 rounded-full bg-rose-500"></span>
+      </button>
+    </div>
+
+    <!-- Account List / Cards -->
+    <div id="vaultContainer" class="space-y-7"></div>
+
+    <!-- Empty State with subtle Japanese cat line-art -->
+    <div id="emptyState" class="hidden py-20 text-center max-w-xs mx-auto">
+      <div id="emptyCatArt" class="mx-auto mb-4 w-20 h-20 flex items-center justify-center text-zinc-400 dark:text-zinc-500"></div>
+      <h2 id="emptyStateTitle" class="text-[15px] font-semibold tracking-tight">Belum ada akun</h2>
+      <p id="emptyStateDesc" class="text-[13px] text-zinc-500 dark:text-zinc-400 mt-1.5 mb-5 leading-relaxed">
+        Simpan email, password, PIN, 2FA, dan catatan penting Anda dengan rapi.
+      </p>
+      <button id="btnEmptyAdd" type="button"
+        class="inline-flex items-center gap-1.5 px-4 h-9 rounded-xl text-[13px] font-medium bg-[#141413] dark:bg-[#f4f4f2] text-white dark:text-[#141413] hover:opacity-90 transition">
+        <i data-lucide="plus" class="w-4 h-4"></i>
+        <span>Tambah Baru</span>
+      </button>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="mt-auto w-full bg-white/60 dark:bg-[#101012]/80 backdrop-blur-sm hairline-t">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 pt-5 pb-24 sm:pb-6 flex flex-col sm:flex-row items-center justify-between gap-3">
+      <div class="flex flex-col items-center sm:items-start gap-1 text-center sm:text-left">
+        <p class="text-[12px] text-zinc-500 dark:text-zinc-400 tracking-wide">
+          Dikembangkan oleh <span class="font-semibold text-zinc-800 dark:text-zinc-200">SoraLabs</span>
+        </p>
+        <p id="footerLastBackup" class="text-[11px] text-zinc-400 dark:text-zinc-500 hidden"></p>
+      </div>
+      <nav aria-label="Bantuan dan Privasi" class="flex items-center gap-3 text-[12px] text-zinc-500 dark:text-zinc-400">
+        <button id="btnFooterFaq" type="button" class="hover:text-zinc-900 dark:hover:text-zinc-100 transition">FAQ</button>
+        <span class="text-zinc-300 dark:text-zinc-700">·</span>
+        <button id="btnFooterPrivacy" type="button" class="hover:text-zinc-900 dark:hover:text-zinc-100 transition">Kebijakan Privasi</button>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- Mobile Floating Add Button -->
+  <button id="btnAddNewMobile" type="button" aria-label="Tambah Akun"
+    class="sm:hidden fixed bottom-6 right-5 z-30 w-13 h-13 p-3.5 rounded-2xl bg-[#141413] dark:bg-[#f4f4f2] text-white dark:text-[#141413] shadow-lg shadow-black/20 flex items-center justify-center active:scale-95 transition">
+    <i data-lucide="plus" class="w-5 h-5"></i>
+  </button>
+
+  <!-- Detail Modal -->
+  <div id="detailModal" class="hidden fixed inset-0 z-50 flex items-end sm:items-center justify-center p-0 sm:p-4 bg-black/40 backdrop-blur-[2px]">
+    <div class="w-full sm:max-w-lg max-h-[90vh] overflow-y-auto rounded-t-3xl sm:rounded-3xl bg-white dark:bg-[#141416] border border-black/[0.08] dark:border-white/[0.09] shadow-2xl animate-modal">
+      <div class="sticky top-0 z-10 flex items-center justify-between gap-3 px-6 py-4 bg-white/95 dark:bg-[#141416]/95 backdrop-blur-md hairline-b">
+        <div class="flex items-center gap-3 min-w-0">
+          <div id="detailBrandIcon" class="w-10 h-10 rounded-xl flex items-center justify-center shrink-0"></div>
+          <div class="min-w-0">
+            <h2 id="detailTitle" class="text-[15px] font-semibold tracking-tight truncate"></h2>
+            <p id="detailSubtitle" class="text-[12px] text-zinc-500 dark:text-zinc-400 truncate"></p>
+          </div>
+        </div>
+        <div class="flex items-center gap-1 shrink-0">
+          <button id="btnDetailPin" type="button" title="Sematkan"
+            class="w-8 h-8 rounded-lg flex items-center justify-center text-zinc-400 hover:bg-black/[0.04] dark:hover:bg-white/[0.06] transition">
+            <i data-lucide="pin" class="w-4 h-4"></i>
+          </button>
+          <button id="btnDetailEdit" type="button" title="Edit"
+            class="w-8 h-8 rounded-lg flex items-center justify-center text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-100 hover:bg-black/[0.04] dark:hover:bg-white/[0.06] transition">
+            <i data-lucide="pencil" class="w-4 h-4"></i>
+          </button>
+          <button id="btnCloseDetail" type="button" title="Tutup"
+            class="w-8 h-8 rounded-lg flex items-center justify-center text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-100 hover:bg-black/[0.04] dark:hover:bg-white/[0.06] transition">
+            <i data-lucide="x" class="w-4 h-4"></i>
+          </button>
+        </div>
+      </div>
+      <div id="detailBody" class="px-6 py-5 space-y-5"></div>
+      <div class="px-6 py-4 hairline-t flex items-center justify-between gap-3">
+        <span id="detailMeta" class="text-[11px] text-zinc-400"></span>
+        <button id="btnDetailDelete" type="button"
+          class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-[12px] font-medium text-rose-600 dark:text-rose-400 hover:bg-rose-50 dark:hover:bg-rose-950/40 transition">
+          <i data-lucide="trash-2" class="w-3.5 h-3.5"></i>
+          <span>Pindah ke Sampah</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Add / Edit Entry Modal -->
+  <div id="entryModal" class="hidden fixed inset-0 z-50 flex items-end sm:items-center justify-center p-0 sm:p-4 bg-black/40 backdrop-blur-[2px]">
+    <form id="entryForm" class="w-full sm:max-w-lg max-h-[92vh] overflow-y-auto rounded-t-3xl sm:rounded-3xl bg-white dark:bg-[#141416] border border-black/[0.08] dark:border-white/[0.09] shadow-2xl animate-modal">
+      <div class="sticky top-0 z-10 flex items-center justify-between px-6 py-4 bg-white/95 dark:bg-[#141416]/95 backdrop-blur-md hairline-b">
+        <h2 id="entryModalTitle" class="text-[15px] font-semibold tracking-tight">Tambah Akun</h2>
+        <button id="btnCloseEntryModal" type="button"
+          class="w-8 h-8 rounded-lg flex items-center justify-center text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-100 hover:bg-black/[0.04] dark:hover:bg-white/[0.06] transition">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+
+      <div class="px-6 py-5 space-y-5">
+        <input type="hidden" id="fieldId" />
+        <div class="grid grid-cols-1 gap-4">
+          <div>
+            <label for="fieldTitle" class="block text-[12px] font-medium text-zinc-500 dark:text-zinc-400 mb-1.5">Nama Akun (Opsional)</label>
+            <input id="fieldTitle" type="text" placeholder="mis. Akun Google Utama"
+              class="w-full px-3.5 h-10 rounded-xl text-[13px] bg-zinc-50 dark:bg-white/[0.04] border border-black/[0.08] dark:border-white/[0.08] focus:outline-none focus:ring-2 focus:ring-zinc-900/15 dark:focus:ring-white/20" />
+          </div>
+          <div>
+            <label class="block text-[12px] font-medium text-zinc-500 dark:text-zinc-400 mb-1.5">Ikon Akun (SVG)</label>
+            <div class="flex items-center gap-3">
+              <div id="customIconPreview" class="w-10 h-10 rounded-xl border border-black/[0.08] dark:border-white/[0.08] bg-zinc-50 dark:bg-white/[0.04] flex items-center justify-center shrink-0 text-zinc-400">
+                <i data-lucide="image" class="w-4 h-4"></i>
+              </div>
+              <div class="flex items-center gap-2 flex-wrap">
+                <button id="btnUploadCustomIcon" type="button"
+                  class="inline-flex items-center gap-1.5 px-3 h-9 rounded-xl text-[12px] font-medium border border-black/[0.08] dark:border-white/[0.08] bg-white dark:bg-white/[0.04] hover:bg-zinc-50 dark:hover:bg-white/[0.08] transition">
+                  <i data-lucide="plus" class="w-3.5 h-3.5"></i>
+                  <span>Tambah Ikon (SVG)</span>
+                </button>
+                <button id="btnRemoveCustomIcon" type="button"
+                  class="hidden inline-flex items-center gap-1 px-2.5 h-9 rounded-xl text-[12px] font-medium text-rose-600 dark:text-rose-400 hover:bg-rose-50 dark:hover:bg-rose-950/40 transition">
+                  <i data-lucide="trash-2" class="w-3.5 h-3.5"></i>
+                  <span>Hapus</span>
+                </button>
+                <input id="inputCustomIconFile" type="file" accept=".svg,image/svg+xml" class="hidden" />
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <div class="flex items-center justify-between mb-1.5">
+            <label class="block text-[12px] font-medium text-zinc-500 dark:text-zinc-400">Email / Username <span class="text-rose-500">*</span></label>
+            <button id="btnAddEmailRow" type="button"
+              class="inline-flex items-center gap-1 text-[12px] font-medium text-zinc-600 dark:text-zinc-300 hover:text-zinc-900 dark:hover:text-white transition">
+              <i data-lucide="plus" class="w-3.5 h-3.5"></i>
+              <span>Tambah Email</span>
+            </button>
+          </div>
+          <div id="formEmailsContainer" class="space-y-2"></div>
+        </div>
+
+        <div>
+          <div class="flex items-center justify-between mb-1.5">
+            <label for="fieldPassword" class="block text-[12px] font-medium text-zinc-500 dark:text-zinc-400">Password</label>
+            <button id="btnInlineGenPass" type="button"
+              class="inline-flex items-center gap-1 text-[12px] font-medium text-zinc-600 dark:text-zinc-300 hover:text-zinc-900 dark:hover:text-white transition">
+              <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
+              <span>Buat Acak</span>
+            </button>
+          </div>
+          <div class="relative">
+            <input id="fieldPassword" type="password" placeholder="Masukkan password..."
+              class="w-full pl-3.5 pr-10 h-10 rounded-xl text-[13px] font-mono bg-zinc-50 dark:bg-white/[0.04] border border-black/[0.08] dark:border-white/[0.08] focus:outline-none focus:ring-2 focus:ring-zinc-900/15 dark:focus:ring-white/20" />
+            <button id="btnToggleFormPass" type="button" aria-label="Lihat password"
+              class="absolute right-2 top-1/2 -translate-y-1/2 p-1.5 rounded-lg text-zinc-400 hover:text-zinc-700 dark:hover:text-zinc-200 transition">
+              <i id="iconFormPassEye" data-lucide="eye" class="w-4 h-4"></i>
+            </button>
+          </div>
+          <div class="mt-2 flex items-center gap-2.5">
+            <div class="flex-1 h-1 rounded-full bg-zinc-200/80 dark:bg-white/10 overflow-hidden">
+              <div id="formPassStrengthBar" class="h-full w-0 rounded-full transition-all duration-300"></div>
+            </div>
+            <span id="formPassStrengthLabel" class="text-[11px] font-medium text-zinc-400 min-w-[68px] text-right">Kosong</span>
+          </div>
+        </div>
+
+        <div>
+          <div class="flex items-center justify-between mb-1.5">
+            <label class="block text-[12px] font-medium text-zinc-500 dark:text-zinc-400">PIN (Opsional)</label>
+            <div class="flex items-center gap-1 p-0.5 rounded-lg bg-zinc-100 dark:bg-white/[0.06] text-[11px]">
+              <button id="btnPinLen4" type="button" class="px-2 py-0.5 rounded-md transition">4 digit</button>
+              <button id="btnPinLen6" type="button" class="px-2 py-0.5 rounded-md transition">6 digit</button>
+              <button id="btnTogglePinVis" type="button" title="Tampilkan PIN" class="px-1.5 py-0.5 rounded-md text-zinc-500 hover:text-zinc-800 dark:hover:text-zinc-200">
+                <i id="iconPinVis" data-lucide="eye" class="w-3.5 h-3.5"></i>
+              </button>
+            </div>
+          </div>
+          <div id="formPinBoxes" class="flex items-center gap-2"></div>
+        </div>
+
+        <div>
+          <label for="fieldLabel" class="block text-[12px] font-medium text-zinc-500 dark:text-zinc-400 mb-1.5">Label</label>
+          <input id="fieldLabel" type="text" placeholder="Masukkan nama label..."
+            class="w-full px-3.5 h-10 rounded-xl text-[13px] bg-zinc-50 dark:bg-white/[0.04] border border-black/[0.08] dark:border-white/[0.08] focus:outline-none focus:ring-2 focus:ring-zinc-900/15 dark:focus:ring-white/20" />
+          <div id="formLabelSuggestions" class="hidden flex flex-wrap gap-1.5 mt-2"></div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+          <div>
+            <label for="fieldUrl" class="block text-[12px] font-medium text-zinc-500 dark:text-zinc-400 mb-1.5">URL Login (Opsional)</label>
+            <input id="fieldUrl" type="url" placeholder="https://..."
+              class="w-full px-3.5 h-10 rounded-xl text-[13px] bg-zinc-50 dark:bg-white/[0.04] border border-black/[0.08] dark:border-white/[0.08] focus:outline-none focus:ring-2 focus:ring-zinc-900/15 dark:focus:ring-white/20" />
+          </div>
+          <div>
+            <label for="fieldTotp" class="block text-[12px] font-medium text-zinc-500 dark:text-zinc-400 mb-1.5">Secret Key 2FA (Opsional)</label>
+            <input id="fieldTotp" type="text" placeholder="Base32 secret..."
+              class="w-full px-3.5 h-10 rounded-xl text-[13px] font-mono bg-zinc-50 dark:bg-white/[0.04] border border-black/[0.08] dark:border-white/[0.08] focus:outline-none focus:ring-2 focus:ring-zinc-900/15 dark:focus:ring-white/20" />
+          </div>
+        </div>
+
+        <div>
+          <label for="fieldNote" class="block text-[12px] font-medium text-zinc-500 dark:text-zinc-400 mb-1.5">Catatan</label>
+          <textarea id="fieldNote" rows="3" placeholder="Kode pemulihan, info tambahan..."
+            class="w-full px-3.5 py-2.5 rounded-xl text-[13px] bg-zinc-50 dark:bg-white/[0.04] border border-black/[0.08] dark:border-white/[0.08] focus:outline-none focus:ring-2 focus:ring-zinc-900/15 dark:focus:ring-white/20 resize-y"></textarea>
+        </div>
+
+        <div>
+          <div class="flex items-center justify-between mb-1.5">
+            <label class="block text-[12px] font-medium text-zinc-500 dark:text-zinc-400">Lampiran (Foto / File)</label>
+            <button id="btnTriggerFileUpload" type="button"
+              class="inline-flex items-center gap-1 text-[12px] font-medium text-zinc-600 dark:text-zinc-300 hover:text-zinc-900 dark:hover:text-white transition">
+              <i data-lucide="paperclip" class="w-3.5 h-3.5"></i>
+              <span>Tambah File</span>
+            </button>
+            <input id="fieldFiles" type="file" multiple class="hidden" />
+          </div>
+          <div id="formAttachmentsList" class="space-y-1.5"></div>
+        </div>
+      </div>
+
+      <div class="sticky bottom-0 z-10 px-6 py-4 bg-white/95 dark:bg-[#141416]/95 backdrop-blur-md hairline-t flex items-center justify-end gap-2">
+        <button id="btnCancelEntry" type="button"
+          class="px-4 h-9 rounded-xl text-[13px] font-medium text-zinc-600 dark:text-zinc-300 hover:bg-zinc-100 dark:hover:bg-white/[0.06] transition">
+          Batal
+        </button>
+        <button type="submit"
+          class="px-5 h-9 rounded-xl text-[13px] font-medium bg-[#141413] dark:bg-[#f4f4f2] text-white dark:text-[#141413] hover:opacity-90 transition">
+          Simpan
+        </button>
+      </div>
+    </form>
+  </div>
+
+  <!-- Password Generator Modal -->
+  <div id="generatorModal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/40 backdrop-blur-[2px]">
+    <div class="w-full max-w-sm rounded-3xl bg-white dark:bg-[#141416] border border-black/[0.08] dark:border-white/[0.09] shadow-2xl p-6 space-y-5 animate-modal">
+      <div class="flex items-center justify-between">
+        <h3 class="text-[15px] font-semibold tracking-tight">Generator Password</h3>
+        <button id="btnCloseGenerator" type="button" class="w-8 h-8 rounded-lg flex items-center justify-center text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-100 hover:bg-black/[0.04] dark:hover:bg-white/[0.06] transition">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+      <div class="rounded-2xl bg-zinc-50 dark:bg-white/[0.04] border border-black/[0.07] dark:border-white/[0.07] p-4 flex items-center justify-between gap-3">
+        <code id="genOutput" class="text-[14px] font-mono break-all leading-relaxed select-all"></code>
+        <button id="btnGenCopy" type="button" title="Salin" class="p-2 rounded-lg text-zinc-500 hover:text-zinc-900 dark:hover:text-white hover:bg-black/[0.05] dark:hover:bg-white/[0.08] transition shrink-0">
+          <i data-lucide="copy" class="w-4 h-4"></i>
+        </button>
+      </div>
+      <div class="space-y-3 text-[13px]">
+        <div>
+          <div class="flex justify-between mb-1.5">
+            <span class="text-zinc-500 dark:text-zinc-400">Panjang</span>
+            <span id="genLengthVal" class="font-medium font-mono">18</span>
+          </div>
+          <input id="genLength" type="range" min="8" max="40" value="18" class="w-full accent-zinc-900 dark:accent-zinc-100" />
+        </div>
+        <div class="grid grid-cols-2 gap-2.5 pt-1">
+          <label class="flex items-center gap-2 cursor-pointer text-zinc-700 dark:text-zinc-300"><input id="genUpper" type="checkbox" checked class="rounded accent-zinc-900 dark:accent-zinc-100" /> Huruf Besar</label>
+          <label class="flex items-center gap-2 cursor-pointer text-zinc-700 dark:text-zinc-300"><input id="genLower" type="checkbox" checked class="rounded accent-zinc-900 dark:accent-zinc-100" /> Huruf Kecil</label>
+          <label class="flex items-center gap-2 cursor-pointer text-zinc-700 dark:text-zinc-300"><input id="genNum" type="checkbox" checked class="rounded accent-zinc-900 dark:accent-zinc-100" /> Angka</label>
+          <label class="flex items-center gap-2 cursor-pointer text-zinc-700 dark:text-zinc-300"><input id="genSym" type="checkbox" checked class="rounded accent-zinc-900 dark:accent-zinc-100" /> Simbol</label>
+        </div>
+      </div>
+      <button id="btnGenRegenerate" type="button" class="w-full h-10 rounded-xl text-[13px] font-medium bg-[#141413] dark:bg-[#f4f4f2] text-white dark:text-[#141413] hover:opacity-90 transition flex items-center justify-center gap-1.5">
+        <i data-lucide="refresh-cw" class="w-3.5 h-3.5"></i><span>Buat Ulang</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Audit Modal -->
+  <div id="auditModal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/40 backdrop-blur-[2px]">
+    <div class="w-full max-w-md max-h-[85vh] overflow-y-auto rounded-3xl bg-white dark:bg-[#141416] border border-black/[0.08] dark:border-white/[0.09] shadow-2xl p-6 space-y-4 animate-modal">
+      <div class="flex items-center justify-between">
+        <h3 class="text-[15px] font-semibold tracking-tight">Audit Keamanan</h3>
+        <button id="btnCloseAudit" type="button" class="w-8 h-8 rounded-lg flex items-center justify-center text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-100 hover:bg-black/[0.04] dark:hover:bg-white/[0.06] transition">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+      <div id="auditContent" class="space-y-4 text-[13px]"></div>
+    </div>
+  </div>
+
+  <!-- Backup History Modal -->
+  <div id="backupHistoryModal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/40 backdrop-blur-[2px]">
+    <div class="w-full max-w-md max-h-[85vh] overflow-y-auto rounded-3xl bg-white dark:bg-[#141416] border border-black/[0.08] dark:border-white/[0.09] shadow-2xl p-6 space-y-4 animate-modal">
+      <div class="flex items-center justify-between">
+        <div>
+          <h3 class="text-[15px] font-semibold tracking-tight">Riwayat Backup</h3>
+          <p id="backupHistorySubtitle" class="text-[12px] text-zinc-500 dark:text-zinc-400 mt-0.5"></p>
+        </div>
+        <button id="btnCloseBackupHistory" type="button" class="w-8 h-8 rounded-lg flex items-center justify-center text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-100 hover:bg-black/[0.04] dark:hover:bg-white/[0.06] transition">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+      <div id="backupHistoryList" class="space-y-2"></div>
+      <div class="flex items-center justify-between gap-2 pt-2 hairline-t">
+        <button id="btnClearBackupHistory" type="button" class="text-[12px] font-medium text-zinc-400 hover:text-rose-500 transition">Hapus Riwayat</button>
+        <button id="btnQuickBackupJson" type="button" class="px-4 h-9 rounded-xl text-[12px] font-medium bg-[#141413] dark:bg-[#f4f4f2] text-white dark:text-[#141413] hover:opacity-90 transition">
+          Backup Sekarang
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Lock Settings Modal -->
+  <div id="lockSettingsModal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/40 backdrop-blur-[2px]">
+    <div class="w-full max-w-sm rounded-3xl bg-white dark:bg-[#141416] border border-black/[0.08] dark:border-white/[0.09] shadow-2xl p-6 space-y-4 animate-modal">
+      <div class="flex items-center justify-between">
+        <h3 class="text-[15px] font-semibold tracking-tight">Kunci Layar (PIN)</h3>
+        <button id="btnCloseLockSettings" type="button" class="w-8 h-8 rounded-lg flex items-center justify-center text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-100 hover:bg-black/[0.04] dark:hover:bg-white/[0.06] transition">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+      <p class="text-[12px] text-zinc-500 dark:text-zinc-400 leading-relaxed">Opsional. Mengunci tampilan NekoPass di perangkat ini dengan PIN 4 atau 6 digit (100% lokal di browser).</p>
+
+      <div class="space-y-3">
+        <div>
+          <label for="lockNewPin" class="block text-[12px] font-medium text-zinc-500 dark:text-zinc-400 mb-1.5">PIN Baru (4–6 digit angka)</label>
+          <input id="lockNewPin" type="password" inputmode="numeric" maxlength="6" placeholder="mis. 1234"
+            class="w-full px-3.5 h-10 rounded-xl text-[14px] font-mono tracking-widest bg-zinc-50 dark:bg-white/[0.04] border border-black/[0.08] dark:border-white/[0.08] focus:outline-none focus:ring-2 focus:ring-zinc-900/15 dark:focus:ring-white/20" />
+        </div>
+        <div>
+          <label for="lockIdleSelect" class="block text-[12px] font-medium text-zinc-500 dark:text-zinc-400 mb-1.5">Kunci Otomatis Saat Diam</label>
+          <select id="lockIdleSelect"
+            class="w-full px-3 h-10 rounded-xl text-[13px] bg-zinc-50 dark:bg-white/[0.04] border border-black/[0.08] dark:border-white/[0.08] focus:outline-none focus:ring-2 focus:ring-zinc-900/15 dark:focus:ring-white/20">
+            <option value="0">Manual saja</option>
+            <option value="1">Setelah 1 menit</option>
+            <option value="5">Setelah 5 menit</option>
+            <option value="15">Setelah 15 menit</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="flex items-center justify-between gap-2 pt-2">
+        <button id="btnDisableLock" type="button" class="hidden px-3 h-9 rounded-xl text-[12px] font-medium text-rose-600 dark:text-rose-400 hover:bg-rose-50 dark:hover:bg-rose-950/40 transition">
+          Matikan Kunci
+        </button>
+        <button id="btnSaveLockSettings" type="button" class="ml-auto px-4 h-9 rounded-xl text-[13px] font-medium bg-[#141413] dark:bg-[#f4f4f2] text-white dark:text-[#141413] hover:opacity-90 transition">
+          Simpan
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Import Confirmation Modal (Gabung vs Ganti Semua) -->
+  <div id="importConfirmModal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/40 backdrop-blur-[2px]">
+    <div class="w-full max-w-sm rounded-3xl bg-white dark:bg-[#141416] border border-black/[0.08] dark:border-white/[0.09] shadow-2xl p-6 space-y-4 animate-modal">
+      <div class="flex items-center justify-between">
+        <h3 class="text-[15px] font-semibold tracking-tight">Konfirmasi Impor</h3>
+        <button id="btnCancelImportConfirm" type="button" class="w-8 h-8 rounded-lg flex items-center justify-center text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-100 hover:bg-black/[0.04] dark:hover:bg-white/[0.06] transition">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+      <div class="p-3.5 rounded-2xl bg-zinc-50 dark:bg-white/[0.04] text-[13px] space-y-1">
+        <div class="font-medium" id="importSummaryCount">0 akun ditemukan</div>
+        <div class="text-[12px] text-zinc-500 dark:text-zinc-400" id="importSummarySource"></div>
+      </div>
+      <p class="text-[12px] text-zinc-500 dark:text-zinc-400 leading-relaxed">Pilih cara memasukkan data ini ke NekoPass:</p>
+      <div class="grid grid-cols-2 gap-2">
+        <button id="btnImportMerge" type="button" class="h-10 rounded-xl text-[13px] font-medium bg-[#141413] dark:bg-[#f4f4f2] text-white dark:text-[#141413] hover:opacity-90 transition">
+          Gabung Data
+        </button>
+        <button id="btnImportReplace" type="button" class="h-10 rounded-xl text-[13px] font-medium border border-rose-300 dark:border-rose-800 text-rose-600 dark:text-rose-400 hover:bg-rose-50 dark:hover:bg-rose-950/40 transition">
+          Ganti Semua
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Export JSON Modal -->
+  <div id="exportJsonModal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/40 backdrop-blur-[2px]">
+    <div class="w-full max-w-sm rounded-3xl bg-white dark:bg-[#141416] border border-black/[0.08] dark:border-white/[0.09] shadow-2xl p-6 space-y-4 animate-modal">
+      <div class="flex items-center justify-between">
+        <h3 class="text-[15px] font-semibold tracking-tight">Ekspor Backup (.json)</h3>
+        <button id="btnCloseExportJson" type="button" class="w-8 h-8 rounded-lg flex items-center justify-center text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-100 hover:bg-black/[0.04] dark:hover:bg-white/[0.06] transition">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+      <div>
+        <label for="exportEncryptPass" class="block text-[12px] font-medium text-zinc-500 dark:text-zinc-400 mb-1.5">Sandi Enkripsi AES (Opsional)</label>
+        <input id="exportEncryptPass" type="password" placeholder="Kosongkan untuk ekspor biasa..."
+          class="w-full px-3.5 h-10 rounded-xl text-[13px] bg-zinc-50 dark:bg-white/[0.04] border border-black/[0.08] dark:border-white/[0.08] focus:outline-none focus:ring-2 focus:ring-zinc-900/15 dark:focus:ring-white/20" />
+        <p class="text-[11px] text-zinc-400 mt-1.5 leading-relaxed">Isi sandi jika ingin mengunci file cadangan dengan enkripsi AES-256-GCM.</p>
+      </div>
+      <button id="btnConfirmExportEncrypted" type="button"
+        class="w-full h-10 rounded-xl text-[13px] font-medium bg-[#141413] dark:bg-[#f4f4f2] text-white dark:text-[#141413] hover:opacity-90 transition">
+        Unduh Backup
+      </button>
+    </div>
+  </div>
+
+  <!-- Decrypt Import Modal -->
+  <div id="decryptModal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/40 backdrop-blur-[2px]">
+    <div class="w-full max-w-sm rounded-3xl bg-white dark:bg-[#141416] border border-black/[0.08] dark:border-white/[0.09] shadow-2xl p-6 space-y-4 animate-modal">
+      <div class="flex items-center justify-between">
+        <h3 class="text-[15px] font-semibold tracking-tight">Buka File Terenkripsi</h3>
+        <button id="btnCancelDecrypt" type="button" class="w-8 h-8 rounded-lg flex items-center justify-center text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-100 hover:bg-black/[0.04] dark:hover:bg-white/[0.06] transition">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+      <input id="decryptPassInput" type="password" placeholder="Masukkan sandi enkripsi..."
+        class="w-full px-3.5 h-10 rounded-xl text-[13px] bg-zinc-50 dark:bg-white/[0.04] border border-black/[0.08] dark:border-white/[0.08] focus:outline-none focus:ring-2 focus:ring-zinc-900/15 dark:focus:ring-white/20" />
+      <button id="btnConfirmDecrypt" type="button"
+        class="w-full h-10 rounded-xl text-[13px] font-medium bg-[#141413] dark:bg-[#f4f4f2] text-white dark:text-[#141413] hover:opacity-90 transition">
+        Lanjutkan
+      </button>
+    </div>
+  </div>
+
+  <!-- Confirm Modal -->
+  <div id="confirmModal" class="hidden fixed inset-0 z-[60] flex items-center justify-center p-4 bg-black/40 backdrop-blur-[2px]">
+    <div class="w-full max-w-xs rounded-3xl bg-white dark:bg-[#141416] border border-black/[0.08] dark:border-white/[0.09] shadow-2xl p-6 space-y-4 animate-modal">
+      <h3 id="confirmTitle" class="text-[15px] font-semibold tracking-tight">Konfirmasi</h3>
+      <p id="confirmDesc" class="text-[13px] text-zinc-500 dark:text-zinc-400 leading-relaxed"></p>
+      <div class="flex items-center justify-end gap-2 pt-1">
+        <button id="btnConfirmCancel" type="button" class="px-3.5 h-9 rounded-xl text-[13px] font-medium text-zinc-600 dark:text-zinc-300 hover:bg-zinc-100 dark:hover:bg-white/[0.06] transition">Batal</button>
+        <button id="btnConfirmOk" type="button" class="px-4 h-9 rounded-xl text-[13px] font-medium bg-rose-600 text-white hover:bg-rose-700 transition">Hapus</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- FAQ & Privacy Modal -->
+  <div id="infoModal" class="hidden fixed inset-0 z-50 flex items-end sm:items-center justify-center p-0 sm:p-4 bg-black/40 backdrop-blur-[2px]">
+    <div class="w-full sm:max-w-lg max-h-[88vh] flex flex-col rounded-t-3xl sm:rounded-3xl bg-white dark:bg-[#141416] border border-black/[0.08] dark:border-white/[0.09] shadow-2xl animate-modal overflow-hidden">
+      <div class="px-6 pt-5 pb-3 hairline-b space-y-3 shrink-0">
+        <div class="flex items-center justify-between gap-3">
+          <div>
+            <h3 class="text-[15px] font-semibold tracking-tight">Bantuan &amp; Privasi</h3>
+            <p class="text-[11px] text-zinc-400 mt-0.5">NekoPass · Side Client · SoraLabs</p>
+          </div>
+          <button id="btnCloseInfoModal" type="button" class="w-8 h-8 rounded-lg flex items-center justify-center text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-100 hover:bg-black/[0.04] dark:hover:bg-white/[0.06] transition">
+            <i data-lucide="x" class="w-4 h-4"></i>
+          </button>
+        </div>
+        <div class="inline-flex p-1 rounded-xl bg-zinc-100 dark:bg-white/[0.06] text-[12px] font-medium">
+          <button id="tabBtnFaq" type="button" class="px-3.5 py-1.5 rounded-lg transition bg-white dark:bg-[#1e1e22] text-zinc-900 dark:text-white shadow-2xs">FAQ</button>
+          <button id="tabBtnPrivacy" type="button" class="px-3.5 py-1.5 rounded-lg transition text-zinc-500 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-white">Kebijakan Privasi</button>
+        </div>
+      </div>
+
+      <div class="px-6 py-5 overflow-y-auto space-y-3 text-[13px] leading-relaxed">
+        <!-- FAQ Panel -->
+        <div id="panelFaq" class="space-y-2.5">
+          <details class="group rounded-2xl bg-zinc-50 dark:bg-white/[0.04] px-4 py-3" open>
+            <summary class="flex items-center justify-between gap-2 font-medium cursor-pointer list-none">
+              <span>Apa itu NekoPass?</span>
+              <i data-lucide="chevron-down" class="w-4 h-4 text-zinc-400 group-open:rotate-180 transition shrink-0"></i>
+            </summary>
+            <p class="mt-2 text-[12px] text-zinc-500 dark:text-zinc-400">
+              NekoPass adalah brankas pribadi minimalis untuk menyimpan email, password, PIN, kode 2FA/TOTP, catatan, dan lampiran file yang berjalan 100% di sisi klien (Side Client) langsung di browser Anda.
+            </p>
+          </details>
+
+          <details class="group rounded-2xl bg-zinc-50 dark:bg-white/[0.04] px-4 py-3">
+            <summary class="flex items-center justify-between gap-2 font-medium cursor-pointer list-none">
+              <span>Di mana data saya disimpan?</span>
+              <i data-lucide="chevron-down" class="w-4 h-4 text-zinc-400 group-open:rotate-180 transition shrink-0"></i>
+            </summary>
+            <p class="mt-2 text-[12px] text-zinc-500 dark:text-zinc-400">
+              Seluruh data disimpan secara lokal di browser perangkat Anda menggunakan <strong>IndexedDB</strong> (dengan cadangan ke <code>localStorage</code>). Tidak ada server atau database pengembang yang menyimpan data akun Anda.
+            </p>
+          </details>
+
+          <details class="group rounded-2xl bg-zinc-50 dark:bg-white/[0.04] px-4 py-3">
+            <summary class="flex items-center justify-between gap-2 font-medium cursor-pointer list-none">
+              <span>Apakah aman jika di-hosting di Netlify?</span>
+              <i data-lucide="chevron-down" class="w-4 h-4 text-zinc-400 group-open:rotate-180 transition shrink-0"></i>
+            </summary>
+            <p class="mt-2 text-[12px] text-zinc-500 dark:text-zinc-400">
+              Aman. Hosting statis seperti Netlify hanya mengirimkan file tampilan aplikasi ke browser Anda. Setiap data yang Anda tambah atau ubah tetap tersimpan di perangkat Anda dan tidak dikirim ke server Netlify.
+            </p>
+          </details>
+
+          <details class="group rounded-2xl bg-zinc-50 dark:bg-white/[0.04] px-4 py-3">
+            <summary class="flex items-center justify-between gap-2 font-medium cursor-pointer list-none">
+              <span>Bagaimana jika cache browser dihapus atau ganti HP?</span>
+              <i data-lucide="chevron-down" class="w-4 h-4 text-zinc-400 group-open:rotate-180 transition shrink-0"></i>
+            </summary>
+            <p class="mt-2 text-[12px] text-zinc-500 dark:text-zinc-400">
+              Menghapus data situs di browser akan menghapus data lokal NekoPass. Rutin lakukan <strong>Ekspor Backup (.json)</strong> lewat menu <code>•••</code> (disarankan mengaktifkan sandi enkripsi AES) dan pantau tanggal di <strong>Riwayat Backup</strong>.
+            </p>
+          </details>
+
+          <details class="group rounded-2xl bg-zinc-50 dark:bg-white/[0.04] px-4 py-3">
+            <summary class="flex items-center justify-between gap-2 font-medium cursor-pointer list-none">
+              <span>Bisa impor data dari Chrome atau Bitwarden?</span>
+              <i data-lucide="chevron-down" class="w-4 h-4 text-zinc-400 group-open:rotate-180 transition shrink-0"></i>
+            </summary>
+            <p class="mt-2 text-[12px] text-zinc-500 dark:text-zinc-400">
+              Bisa. Pilih menu <code>•••</code> → <strong>Impor (.json / .csv)</strong>, lalu Anda akan diberi pilihan untuk <strong>Gabung Data</strong> atau <strong>Ganti Semua</strong>.
+            </p>
+          </details>
+
+          <details class="group rounded-2xl bg-zinc-50 dark:bg-white/[0.04] px-4 py-3">
+            <summary class="flex items-center justify-between gap-2 font-medium cursor-pointer list-none">
+              <span>Apa fungsi Kunci Layar (PIN) dan Mode Privasi?</span>
+              <i data-lucide="chevron-down" class="w-4 h-4 text-zinc-400 group-open:rotate-180 transition shrink-0"></i>
+            </summary>
+            <p class="mt-2 text-[12px] text-zinc-500 dark:text-zinc-400">
+              <strong>Kunci Layar (PIN)</strong> mengunci tampilan aplikasi saat tidak digunakan (opsional, bisa diatur <em>auto-lock</em>). <strong>Mode Privasi</strong> (ikon mata) mengaburkan email saat layar sedang dilihat orang lain.
+            </p>
+          </details>
+        </div>
+
+        <!-- Privacy Policy Panel -->
+        <div id="panelPrivacy" class="hidden space-y-4 text-[12px] text-zinc-600 dark:text-zinc-300">
+          <p class="text-[11px] text-zinc-400">Terakhir diperbarui: 27 Desember 2026</p>
+
+          <div class="space-y-1">
+            <h4 class="text-[13px] font-semibold text-zinc-900 dark:text-zinc-100">1. Tanpa Pengumpulan Data</h4>
+            <p>NekoPass tidak mengumpulkan, menyimpan, melacak, atau menjual data pribadi, email, password, PIN, secret 2FA, catatan, maupun file lampiran Anda ke server mana pun.</p>
+          </div>
+
+          <div class="space-y-1">
+            <h4 class="text-[13px] font-semibold text-zinc-900 dark:text-zinc-100">2. Penyimpanan 100% Lokal (Side Client)</h4>
+            <p>Seluruh data Anda hanya tersimpan di dalam penyimpanan lokal browser perangkat Anda (IndexedDB dengan <em>fallback</em> localStorage). Menghapus data browser akan menghapus data tersebut dari perangkat.</p>
+          </div>
+
+          <div class="space-y-1">
+            <h4 class="text-[13px] font-semibold text-zinc-900 dark:text-zinc-100">3. Enkripsi Backup Opsional</h4>
+            <p>Saat mengekspor backup <code>.json</code> dengan sandi, file dienkripsi langsung di browser Anda menggunakan standar <strong>AES-256-GCM</strong> (PBKDF2 100.000 iterasi, SHA-256) melalui Web Crypto API (memerlukan HTTPS atau localhost).</p>
+          </div>
+
+          <div class="space-y-1">
+            <h4 class="text-[13px] font-semibold text-zinc-900 dark:text-zinc-100">4. Pustaka Pihak Ketiga (CDN)</h4>
+            <p>Antarmuka NekoPass memuat Tailwind CSS, Lucide Icons, dan SheetJS dari CDN resmi saat dibuka. Pustaka tersebut hanya menangani tampilan dan ekspor spreadsheet di browser serta tidak pernah menerima atau mengirim isi brankas Anda.</p>
+          </div>
+
+          <div class="space-y-1">
+            <h4 class="text-[13px] font-semibold text-zinc-900 dark:text-zinc-100">5. Tanggung Jawab Cadangan</h4>
+            <p>Karena tidak ada server pemulihan, Anda bertanggung jawab penuh menjaga file backup dan mengingat sandi enkripsi backup maupun PIN Kunci Layar yang Anda aktifkan.</p>
+          </div>
+
+          <div class="rounded-2xl bg-zinc-50 dark:bg-white/[0.04] p-3.5 text-zinc-500 dark:text-zinc-400">
+            Dikembangkan oleh <strong class="text-zinc-800 dark:text-zinc-200">SoraLabs</strong>. Jika Anda menggunakan aplikasi ini secara offline atau di-hosting sendiri, kebijakan tanpa pengiriman data ini tetap berlaku sepenuhnya.
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div id="toastContainer" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-[80] flex flex-col items-center gap-2 pointer-events-none"></div>
+
+  <script>
+    (function () {
+      'use strict';
+
+      const DB_NAME = 'NekoPassDB';
+      const DB_VERSION = 1;
+      const STORE_NAME = 'vault';
+      const LS_KEY = 'nekopass_entries_v1';
+      const LS_META = 'nekopass_meta_v1';
+      const LS_THEME = 'nekopass_theme_v1';
+
+      const state = {
+        db: null,
+        usingIdb: false,
+        entries: [],
+        backupHistory: [],
+        lockConfig: { enabled: false, pinHash: '', pinLength: 4, idleMinutes: 5 },
+        isLocked: false,
+        lockBuffer: '',
+        idleTimer: null,
+        activeLabel: 'Semua',
+        showTrash: false,
+        privacyBlur: false,
+        activeDetailId: null,
+        detailPassVisible: false,
+        detailPinVisible: false,
+        detailTotpVisible: false,
+        detailHistoryOpen: false,
+        detailHistoryRevealIdx: -1,
+        formEmails: [''],
+        formCustomIcon: null,
+        formPinLength: 6,
+        formPinDigits: ['', '', '', '', '', ''],
+        formPinVisible: false,
+        formAttachments: [],
+        pendingEncryptedPayload: null,
+        pendingImportData: null,
+        pendingImportSource: '',
+        confirmCallback: null,
+        totpInterval: null,
+        clipClearTimer: null
+      };
+
+      // Minimalist Japanese cat SVGs for empty states
+      const CAT_EMPTY_SVG = `<svg viewBox="0 0 80 80" fill="none" class="w-16 h-16" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M22 36L18 16l15 10h14l15-10-4 20"/>
+        <path d="M20 42c0-11 9-18 20-18s20 7 20 18c0 12-8 22-20 22S20 54 20 42Z"/>
+        <circle cx="33" cy="40" r="1.6" fill="currentColor" stroke="none"/>
+        <circle cx="47" cy="40" r="1.6" fill="currentColor" stroke="none"/>
+        <path d="M37 46l3 2.5 3-2.5"/>
+        <path d="M12 44h10M13 49h9M58 44h10M58 49h9" opacity="0.6"/>
+        <circle cx="40" cy="60" r="3" fill="#d94f3d" stroke="none"/>
+      </svg>`;
+
+      const CAT_TRASH_SVG = `<svg viewBox="0 0 80 80" fill="none" class="w-16 h-16" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M22 38L19 20l13 9h16l13-9-3 18"/>
+        <path d="M20 42c0-10 9-17 20-17s20 7 20 17c0 11-8 20-20 20S20 53 20 42Z"/>
+        <path d="M30 41c1.5 1.5 4.5 1.5 6 0M44 41c1.5 1.5 4.5 1.5 6 0"/>
+        <path d="M38 47h4"/>
+        <path d="M55 21l6-3M58 26l5-1" opacity="0.5"/>
+      </svg>`;
+
+      // PWA dynamic manifest registration (safe in Canvas & Netlify)
+      function registerInlineManifest() {
+        try {
+          const logoEl = document.getElementById('appHeaderLogo');
+          const iconHref = logoEl ? logoEl.src : '';
+          const manifest = {
+            name: 'NekoPass',
+            short_name: 'NekoPass',
+            description: 'Brankas kata sandi minimalis sisi klien dengan identitas kucing Jepang.',
+            start_url: '.',
+            display: 'standalone',
+            background_color: '#f6f6f4',
+            theme_color: '#141413',
+            icons: iconHref ? [{ src: iconHref, sizes: '256x256', type: 'image/png' }] : []
+          };
+          const blob = new Blob([JSON.stringify(manifest)], { type: 'application/manifest+json' });
+          const link = document.createElement('link');
+          link.rel = 'manifest';
+          link.href = URL.createObjectURL(blob);
+          document.head.appendChild(link);
+        } catch (err) {}
+      }
+
+      function generateId() {
+        return 'np_' + Date.now().toString(36) + '_' + Math.random().toString(36).slice(2, 8);
+      }
+
+      function escapeHtml(str) {
+        return String(str ?? '')
+          .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+      }
+
+      function getEntryEmails(item) {
+        if (item && Array.isArray(item.emails) && item.emails.length) {
+          return item.emails.map((s) => String(s || '').trim()).filter(Boolean);
+        }
+        return item && item.email ? [String(item.email).trim()] : [];
+      }
+
+      function getInitialSampleData() {
+        const now = Date.now();
+        return [
+          {
+            id: generateId(),
+            title: 'Google Utama',
+            emails: ['ree@gmail.com', 'ree.work@gmail.com'],
+            email: 'ree@gmail.com',
+            password: 'Neko!Pass2026#Minimal',
+            pinCode: '482910',
+            totpSecret: 'JBSWY3DPEHPK3PXP',
+            url: 'https://accounts.google.com',
+            note: 'Kode pemulihan disimpan secara fisik.\nRecovery email: ree.cadangan@proton.me',
+            label: 'Pribadi',
+            pinned: true,
+            attachments: [],
+            history: [],
+            createdAt: now - 86400000 * 14,
+            updatedAt: now - 3600000 * 5
+          },
+          {
+            id: generateId(),
+            title: 'Portal Kerja',
+            emails: ['ree@outlook.com'],
+            email: 'ree@outlook.com',
+            password: 'Kerja@9921_Secure!',
+            pinCode: '1904',
+            totpSecret: '',
+            url: 'https://login.microsoftonline.com',
+            note: 'Password diperbarui setiap 90 hari.',
+            label: 'Kerja',
+            pinned: false,
+            attachments: [],
+            history: [],
+            createdAt: now - 86400000 * 7,
+            updatedAt: now - 86400000 * 2
+          },
+          {
+            id: generateId(),
+            title: 'Email Keuangan',
+            emails: ['vault.ree@proton.me'],
+            email: 'vault.ree@proton.me',
+            password: 'Pr0t0n!Vault#8842Zx',
+            pinCode: '',
+            totpSecret: '',
+            url: 'https://account.proton.me',
+            note: 'Khusus e-statement dan notifikasi tagihan.',
+            label: 'Keuangan',
+            pinned: false,
+            attachments: [],
+            history: [],
+            createdAt: now - 86400000 * 3,
+            updatedAt: now - 7200000
+          }
+        ];
+      }
+
+      // ---------- IndexedDB + localStorage Fallback ----------
+      function openIdb() {
+        return new Promise((resolve) => {
+          if (!window.indexedDB) { resolve(null); return; }
+          try {
+            const req = indexedDB.open(DB_NAME, DB_VERSION);
+            req.onupgradeneeded = (e) => {
+              const db = e.target.result;
+              if (!db.objectStoreNames.contains(STORE_NAME)) {
+                db.createObjectStore(STORE_NAME);
+              }
+            };
+            req.onsuccess = () => resolve(req.result);
+            req.onerror = () => resolve(null);
+          } catch (err) { resolve(null); }
+        });
+      }
+
+      function idbGet(key) {
+        return new Promise((resolve) => {
+          if (!state.db) { resolve(undefined); return; }
+          try {
+            const tx = state.db.transaction(STORE_NAME, 'readonly');
+            const req = tx.objectStore(STORE_NAME).get(key);
+            req.onsuccess = () => resolve(req.result);
+            req.onerror = () => resolve(undefined);
+          } catch (err) { resolve(undefined); }
+        });
+      }
+
+      function idbSet(key, val) {
+        return new Promise((resolve) => {
+          if (!state.db) { resolve(false); return; }
+          try {
+            const tx = state.db.transaction(STORE_NAME, 'readwrite');
+            tx.objectStore(STORE_NAME).put(val, key);
+            tx.oncomplete = () => resolve(true);
+            tx.onerror = () => resolve(false);
+          } catch (err) { resolve(false); }
+        });
+      }
+
+      async function loadAllData() {
+        state.db = await openIdb();
+        state.usingIdb = Boolean(state.db);
+        const tag = document.getElementById('storageModeTag');
+        if (tag) tag.textContent = state.usingIdb ? 'IDB' : 'LS';
+
+        let entries = state.usingIdb ? await idbGet('entries') : undefined;
+        let meta = state.usingIdb ? await idbGet('meta') : undefined;
+
+        if (!Array.isArray(entries)) {
+          try {
+            const raw = localStorage.getItem(LS_KEY);
+            if (raw) {
+              const parsed = JSON.parse(raw);
+              if (Array.isArray(parsed)) entries = parsed;
+            }
+          } catch (err) {}
+        }
+
+        if (!meta || typeof meta !== 'object') {
+          try {
+            const rawMeta = localStorage.getItem(LS_META);
+            if (rawMeta) meta = JSON.parse(rawMeta);
+          } catch (err) {}
+        }
+
+        state.entries = Array.isArray(entries) ? entries : getInitialSampleData();
+        state.backupHistory = (meta && Array.isArray(meta.backupHistory)) ? meta.backupHistory : [];
+        if (meta && meta.lockConfig) state.lockConfig = { ...state.lockConfig, ...meta.lockConfig };
+
+        await saveEntries();
+        await saveMeta();
+      }
+
+      async function saveEntries() {
+        if (state.usingIdb) {
+          const ok = await idbSet('entries', state.entries);
+          if (ok) {
+            try { localStorage.setItem(LS_KEY, JSON.stringify(state.entries)); } catch (err) {}
+            return;
+          }
+        }
+        try { localStorage.setItem(LS_KEY, JSON.stringify(state.entries)); } catch (err) {
+          showToast('Penyimpanan penuh, pertimbangkan ekspor & kurangi lampiran', 'error');
+        }
+      }
+
+      async function saveMeta() {
+        const meta = { backupHistory: state.backupHistory, lockConfig: state.lockConfig };
+        if (state.usingIdb) await idbSet('meta', meta);
+        try { localStorage.setItem(LS_META, JSON.stringify(meta)); } catch (err) {}
+      }
+
+      // ---------- Backup History Helpers ----------
+      function formatRelativeTime(ts) {
+        if (!ts) return 'Belum pernah';
+        const diffSec = Math.floor((Date.now() - ts) / 1000);
+        if (diffSec < 60) return 'Baru saja';
+        const diffMin = Math.floor(diffSec / 60);
+        if (diffMin < 60) return `${diffMin} mnt lalu`;
+        const diffHr = Math.floor(diffMin / 60);
+        if (diffHr < 24) return `${diffHr} jam lalu`;
+        const diffDay = Math.floor(diffHr / 24);
+        if (diffDay < 30) return `${diffDay} hari lalu`;
+        return new Date(ts).toLocaleDateString('id-ID', { day: 'numeric', month: 'short', year: 'numeric' });
+      }
+
+      function formatExactDateTime(ts) {
+        return new Date(ts).toLocaleString('id-ID', {
+          day: 'numeric', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit'
+        });
+      }
+
+      function recordBackup(type, count) {
+        state.backupHistory.unshift({
+          id: generateId(),
+          timestamp: Date.now(),
+          type,
+          count
+        });
+        if (state.backupHistory.length > 30) state.backupHistory = state.backupHistory.slice(0, 30);
+        saveMeta();
+        updateBackupIndicators();
+      }
+
+      function updateBackupIndicators() {
+        const latest = state.backupHistory[0];
+        const menuEl = document.getElementById('menuLastBackupText');
+        const footEl = document.getElementById('footerLastBackup');
+        if (latest) {
+          const rel = formatRelativeTime(latest.timestamp);
+          if (menuEl) menuEl.textContent = `Backup: ${rel}`;
+          if (footEl) {
+            footEl.textContent = `Backup terakhir ${formatExactDateTime(latest.timestamp)} · ${latest.type}`;
+            footEl.classList.remove('hidden');
+          }
+        } else {
+          if (menuEl) menuEl.textContent = 'Backup: Belum pernah';
+          if (footEl) footEl.classList.add('hidden');
+        }
+      }
+
+      function openBackupHistoryModal() {
+        const latest = state.backupHistory[0];
+        document.getElementById('backupHistorySubtitle').textContent = latest
+          ? `Terakhir: ${formatExactDateTime(latest.timestamp)} (${formatRelativeTime(latest.timestamp)})`
+          : 'Belum ada riwayat cadangan tercatat';
+
+        const list = document.getElementById('backupHistoryList');
+        if (!state.backupHistory.length) {
+          list.innerHTML = `<div class="py-8 text-center text-[13px] text-zinc-400">Belum pernah melakukan backup di perangkat ini.</div>`;
+        } else {
+          list.innerHTML = state.backupHistory.map((h) => `
+            <div class="flex items-center justify-between gap-3 px-3.5 py-2.5 rounded-2xl bg-zinc-50 dark:bg-white/[0.04]">
+              <div class="min-w-0">
+                <div class="text-[13px] font-medium truncate">${escapeHtml(formatExactDateTime(h.timestamp))}</div>
+                <div class="text-[11px] text-zinc-400">${escapeHtml(formatRelativeTime(h.timestamp))} · ${h.count} akun</div>
+              </div>
+              <span class="px-2 py-0.5 rounded-md text-[10px] font-medium bg-white dark:bg-white/[0.08] border border-black/[0.06] dark:border-white/[0.08] text-zinc-600 dark:text-zinc-300 shrink-0">${escapeHtml(h.type)}</span>
+            </div>
+          `).join('');
+        }
+        document.getElementById('backupHistoryModal').classList.remove('hidden');
+      }
+
+      // ---------- Optional App Lock (PIN) ----------
+      async function hashPin(pin) {
+        if (window.crypto && window.crypto.subtle) {
+          const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode('nekopass:' + pin));
+          return Array.from(new Uint8Array(buf)).map((b) => b.toString(16).padStart(2, '0')).join('');
+        }
+        return btoa('np:' + pin);
+      }
+
+      function updateLockUi() {
+        const badge = document.getElementById('lockStatusBadge');
+        const quickBtn = document.getElementById('btnQuickLock');
+        if (state.lockConfig.enabled) {
+          if (badge) { badge.textContent = 'Aktif'; badge.className = 'text-[10px] font-medium text-emerald-600 dark:text-emerald-400'; }
+          if (quickBtn) { quickBtn.classList.remove('hidden'); quickBtn.classList.add('flex'); }
+        } else {
+          if (badge) { badge.textContent = 'Mati'; badge.className = 'text-[10px] font-medium text-zinc-400'; }
+          if (quickBtn) { quickBtn.classList.add('hidden'); quickBtn.classList.remove('flex'); }
+        }
+      }
+
+      function renderLockDots() {
+        const len = state.lockConfig.pinLength || 4;
+        const container = document.getElementById('lockPinDots');
+        container.innerHTML = Array.from({ length: len }, (_, i) => {
+          const filled = i < state.lockBuffer.length;
+          return `<span class="w-3.5 h-3.5 rounded-full transition-all ${filled ? 'bg-[#d94f3d] scale-110' : 'bg-zinc-300 dark:bg-white/20'}"></span>`;
+        }).join('');
+      }
+
+      function lockApp() {
+        if (!state.lockConfig.enabled) return;
+        state.isLocked = true;
+        state.lockBuffer = '';
+        document.getElementById('lockErrorText').classList.add('hidden');
+        renderLockDots();
+        document.getElementById('lockScreenOverlay').classList.remove('hidden');
+        if (window.lucide) lucide.createIcons();
+      }
+
+      function unlockApp() {
+        state.isLocked = false;
+        state.lockBuffer = '';
+        document.getElementById('lockScreenOverlay').classList.add('hidden');
+        resetIdleTimer();
+      }
+
+      function resetIdleTimer() {
+        if (state.idleTimer) clearTimeout(state.idleTimer);
+        if (!state.lockConfig.enabled || !state.lockConfig.idleMinutes || state.isLocked) return;
+        state.idleTimer = setTimeout(() => { lockApp(); }, state.lockConfig.idleMinutes * 60 * 1000);
+      }
+
+      // ---------- Theme ----------
+      function applyTheme(theme) {
+        const isDark = theme === 'dark';
+        document.documentElement.classList.toggle('dark', isDark);
+        const icon = document.getElementById('iconThemeMenu');
+        const label = document.getElementById('labelThemeMenu');
+        if (icon) icon.setAttribute('data-lucide', isDark ? 'sun' : 'moon');
+        if (label) label.textContent = isDark ? 'Mode Terang' : 'Mode Gelap';
+        if (window.lucide) lucide.createIcons();
+      }
+
+      function initTheme() {
+        let saved = null;
+        try { saved = localStorage.getItem(LS_THEME); } catch (err) {}
+        applyTheme(saved || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'));
+      }
+
+      function toggleTheme() {
+        const next = document.documentElement.classList.contains('dark') ? 'light' : 'dark';
+        try { localStorage.setItem(LS_THEME, next); } catch (err) {}
+        applyTheme(next);
+      }
+
+      // ---------- Toast & Clipboard ----------
+      function showToast(message, type = 'info') {
+        const container = document.getElementById('toastContainer');
+        const el = document.createElement('div');
+        const colors = type === 'error'
+          ? 'bg-rose-600 text-white'
+          : (type === 'success' ? 'bg-[#141413] dark:bg-[#f4f4f2] text-white dark:text-[#141413]' : 'bg-zinc-800 text-white');
+        el.className = `pointer-events-auto px-4 py-2 rounded-full text-[12px] font-medium shadow-lg ${colors} animate-modal`;
+        el.textContent = message;
+        container.appendChild(el);
+        setTimeout(() => {
+          el.style.opacity = '0';
+          el.style.transition = 'opacity 0.2s ease';
+          setTimeout(() => el.remove(), 220);
+        }, 2300);
+      }
+
+      function copyText(text, label = 'Disalin', autoClear = false) {
+        if (!text) return;
+        const done = () => {
+          showToast(label, 'success');
+          if (autoClear) {
+            if (state.clipClearTimer) clearTimeout(state.clipClearTimer);
+            state.clipClearTimer = setTimeout(() => {
+              if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText('').catch(() => {});
+            }, 30000);
+          }
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(done).catch(() => fallbackCopy(text, done));
+        } else {
+          fallbackCopy(text, done);
+        }
+      }
+
+      function fallbackCopy(text, cb) {
+        const ta = document.createElement('textarea');
+        ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+        document.body.appendChild(ta); ta.select();
+        try { document.execCommand('copy'); } catch (err) {}
+        ta.remove(); if (cb) cb();
+      }
+
+      // ---------- Brand / Email Icon ----------
+      function getEmailBrand(email) {
+        const lower = String(email || '').trim().toLowerCase();
+        const domain = lower.includes('@') ? lower.split('@').pop() : '';
+        if (domain === 'gmail.com' || domain === 'googlemail.com') {
+          return {
+            name: 'Gmail',
+            bgClass: 'bg-zinc-50 dark:bg-white/[0.06] border border-black/[0.06] dark:border-white/[0.08]',
+            svg: `<svg viewBox="0 0 24 24" class="w-4 h-4"><path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17Z"/><path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.11-6.72-4.96H1.29v3.14C3.26 21.3 7.31 24 12 24Z"/><path fill="#FBBC05" d="M5.28 14.24c-.24-.72-.38-1.49-.38-2.24s.14-1.52.38-2.24V6.62H1.29C.47 8.24 0 10.06 0 12s.47 3.76 1.29 5.38l3.99-3.14Z"/><path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.99 3.14c.95-2.85 3.6-4.96 6.72-4.96Z"/></svg>`
+          };
+        }
+        if (['outlook.com', 'hotmail.com', 'live.com', 'msn.com'].includes(domain)) {
+          return {
+            name: 'Outlook',
+            bgClass: 'bg-sky-50/70 dark:bg-sky-950/30 border border-sky-200/60 dark:border-sky-800/40',
+            svg: `<svg viewBox="0 0 24 24" class="w-4 h-4"><path fill="#0364B8" d="M22 6.5v11c0 1.1-.9 2-2 2H9.5V4.5H20c1.1 0 2 .9 2 2Z"/><path fill="#28A8EA" d="M9.5 11 15.75 15.5 22 11v6.5c0 1.1-.9 2-2 2H9.5V11Z"/><rect x="2" y="5.5" width="11" height="13" rx="2" fill="#0F6CBD"/><path fill="#FFF" d="M7.5 8.8c-1.85 0-3.1 1.35-3.1 3.2s1.25 3.2 3.1 3.2 3.1-1.35 3.1-3.2-1.25-3.2-3.1-3.2Zm0 4.95c-.95 0-1.55-.75-1.55-1.75s.6-1.75 1.55-1.75 1.55.75 1.55 1.75-.6 1.75-1.55 1.75Z"/></svg>`
+          };
+        }
+        if (['proton.me', 'protonmail.com', 'pm.me'].includes(domain)) {
+          return {
+            name: 'Proton',
+            bgClass: 'bg-violet-50/70 dark:bg-violet-950/30 border border-violet-200/60 dark:border-violet-800/40',
+            svg: `<svg viewBox="0 0 24 24" class="w-4 h-4"><path fill="#6D4AFF" d="M3 6.2c0-.95 1.07-1.5 1.84-.95l5.9 4.24a2.15 2.15 0 0 0 2.52 0l5.9-4.24C19.93 4.7 21 5.25 21 6.2v11.3A2.5 2.5 0 0 1 18.5 20h-13A2.5 2.5 0 0 1 3 17.5V6.2Z"/><path fill="#B39DFF" d="M3 6.2c0-.95 1.07-1.5 1.84-.95L12 10.4l7.16-5.15c.77-.55 1.84 0 1.84.95v1.65l-7.74 5.56a2.15 2.15 0 0 1-2.52 0L3 7.85V6.2Z"/></svg>`
+          };
+        }
+        const initial = (lower[0] || '?').toUpperCase();
+        return {
+          name: 'Akun',
+          bgClass: 'bg-zinc-100 dark:bg-white/[0.06] border border-black/[0.06] dark:border-white/[0.08] text-zinc-600 dark:text-zinc-300',
+          svg: `<span class="text-[13px] font-semibold">${escapeHtml(initial)}</span>`
+        };
+      }
+
+      function getAccountBrand(item) {
+        if (item && item.customIcon) {
+          return {
+            name: item.title || 'Ikon SVG',
+            bgClass: 'bg-white dark:bg-white/[0.06] border border-black/[0.06] dark:border-white/[0.08]',
+            svg: `<img src="${item.customIcon}" alt="" class="w-5 h-5 object-contain shrink-0" />`
+          };
+        }
+        return getEmailBrand(getEntryEmails(item)[0] || '');
+      }
+
+      // ---------- Strength & Password Generator ----------
+      function evaluatePasswordStrength(pass) {
+        if (!pass) return { score: 0, label: 'Kosong', barClass: 'bg-zinc-300', textClass: 'text-zinc-400', pct: 0 };
+        let s = 0;
+        if (pass.length >= 8) s++;
+        if (pass.length >= 12) s++;
+        if (/[A-Z]/.test(pass) && /[a-z]/.test(pass)) s++;
+        if (/\d/.test(pass)) s++;
+        if (/[^A-Za-z0-9]/.test(pass)) s++;
+        if (s <= 2) return { score: s, label: 'Lemah', barClass: 'bg-rose-500', textClass: 'text-rose-500', pct: 33 };
+        if (s <= 3) return { score: s, label: 'Cukup', barClass: 'bg-amber-500', textClass: 'text-amber-500', pct: 66 };
+        return { score: s, label: 'Kuat', barClass: 'bg-emerald-500', textClass: 'text-emerald-600 dark:text-emerald-400', pct: 100 };
+      }
+
+      function generateStrongPassword(opts = { len: 18, upper: true, lower: true, num: true, sym: true }) {
+        let pool = '';
+        if (opts.upper) pool += 'ABCDEFGHJKLMNPQRSTUVWXYZ';
+        if (opts.lower) pool += 'abcdefghijkmnopqrstuvwxyz';
+        if (opts.num) pool += '23456789';
+        if (opts.sym) pool += '!@#$%^&*-_+=?';
+        if (!pool) pool = 'abcdefghijkmnopqrstuvwxyz23456789';
+        const arr = new Uint32Array(opts.len);
+        crypto.getRandomValues(arr);
+        return Array.from(arr, (n) => pool[n % pool.length]).join('');
+      }
+
+      // ---------- TOTP ----------
+      function base32ToBytes(base32) {
+        const clean = String(base32 || '').replace(/[\s=-]+/g, '').toUpperCase();
+        const alpha = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ234567';
+        let bits = '';
+        for (let i = 0; i < clean.length; i++) {
+          const val = alpha.indexOf(clean[i]);
+          if (val !== -1) bits += val.toString(2).padStart(5, '0');
+        }
+        const bytes = [];
+        for (let i = 0; i + 8 <= bits.length; i += 8) bytes.push(parseInt(bits.slice(i, i + 8), 2));
+        return new Uint8Array(bytes);
+      }
+
+      async function generateTotp(secret) {
+        if (!secret || !window.crypto || !window.crypto.subtle) return null;
+        try {
+          const keyBytes = base32ToBytes(secret);
+          if (!keyBytes.length) return null;
+          const epoch = Math.floor(Date.now() / 1000);
+          const buf = new ArrayBuffer(8);
+          new DataView(buf).setUint32(4, Math.floor(epoch / 30), false);
+          const key = await crypto.subtle.importKey('raw', keyBytes, { name: 'HMAC', hash: 'SHA-1' }, false, ['sign']);
+          const sig = new Uint8Array(await crypto.subtle.sign('HMAC', key, buf));
+          const off = sig[sig.length - 1] & 0x0f;
+          const code = ((sig[off] & 0x7f) << 24 | (sig[off + 1] & 0xff) << 16 | (sig[off + 2] & 0xff) << 8 | (sig[off + 3] & 0xff)) % 1000000;
+          return { code: String(code).padStart(6, '0'), remaining: 30 - (epoch % 30) };
+        } catch (err) { return null; }
+      }
+
+      // ---------- AES-GCM + Chunked Base64 ----------
+      function arrayBufferToBase64(buf) {
+        const bytes = new Uint8Array(buf);
+        let binary = '';
+        const chunk = 0x8000;
+        for (let i = 0; i < bytes.length; i += chunk) {
+          binary += String.fromCharCode.apply(null, bytes.subarray(i, i + chunk));
+        }
+        return btoa(binary);
+      }
+
+      function triggerBlobDownload(blob, filename) {
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url; a.download = filename; a.style.display = 'none';
+        document.body.appendChild(a); a.click();
+        setTimeout(() => { a.remove(); URL.revokeObjectURL(url); }, 1500);
+      }
+
+      async function encryptJsonPayload(obj, passphrase) {
+        if (!window.crypto || !window.crypto.subtle) throw new Error('SUBTLE_UNAVAILABLE');
+        const enc = new TextEncoder();
+        const salt = crypto.getRandomValues(new Uint8Array(16));
+        const iv = crypto.getRandomValues(new Uint8Array(12));
+        const baseKey = await crypto.subtle.importKey('raw', enc.encode(passphrase), 'PBKDF2', false, ['deriveKey']);
+        const key = await crypto.subtle.deriveKey({ name: 'PBKDF2', salt, iterations: 100000, hash: 'SHA-256' }, baseKey, { name: 'AES-GCM', length: 256 }, false, ['encrypt']);
+        const cipher = await crypto.subtle.encrypt({ name: 'AES-GCM', iv }, key, enc.encode(JSON.stringify(obj)));
+        return {
+          app: 'NekoPass', version: 2, encrypted: true, exportedAt: new Date().toISOString(),
+          salt: arrayBufferToBase64(salt), iv: arrayBufferToBase64(iv), data: arrayBufferToBase64(cipher)
+        };
+      }
+
+      async function decryptJsonPayload(payload, passphrase) {
+        if (!window.crypto || !window.crypto.subtle) throw new Error('SUBTLE_UNAVAILABLE');
+        const fromB64 = (b64) => Uint8Array.from(atob(b64), (c) => c.charCodeAt(0));
+        const enc = new TextEncoder();
+        const baseKey = await crypto.subtle.importKey('raw', enc.encode(passphrase), 'PBKDF2', false, ['deriveKey']);
+        const key = await crypto.subtle.deriveKey({ name: 'PBKDF2', salt: fromB64(payload.salt), iterations: 100000, hash: 'SHA-256' }, baseKey, { name: 'AES-GCM', length: 256 }, false, ['decrypt']);
+        const plain = await crypto.subtle.decrypt({ name: 'AES-GCM', iv: fromB64(payload.iv) }, key, fromB64(payload.data));
+        return JSON.parse(new TextDecoder().decode(plain));
+      }
+
+      // ---------- CSV Parser (Chrome / Bitwarden / Standard) ----------
+      function parseCsvLine(line) {
+        const result = [];
+        let cur = '';
+        let inQuotes = false;
+        for (let i = 0; i < line.length; i++) {
+          const ch = line[i];
+          if (ch === '"') {
+            if (inQuotes && line[i + 1] === '"') { cur += '"'; i++; }
+            else inQuotes = !inQuotes;
+          } else if (ch === ',' && !inQuotes) {
+            result.push(cur); cur = '';
+          } else { cur += ch; }
+        }
+        result.push(cur);
+        return result;
+      }
+
+      function parseCsvToEntries(text) {
+        const lines = String(text || '').replace(/^\uFEFF/, '').split(/\r?\n/).filter((l) => l.trim().length > 0);
+        if (lines.length < 2) return [];
+        const headers = parseCsvLine(lines[0]).map((h) => h.trim().toLowerCase());
+        const findIdx = (...names) => headers.findIndex((h) => names.some((n) => h === n || h.includes(n)));
+
+        const iTitle = findIdx('name', 'nama akun', 'title');
+        const iUrl = findIdx('url', 'login_uri', 'uri');
+        const iUser = findIdx('username', 'email', 'login_username');
+        const iPass = findIdx('password', 'login_password');
+        const iNote = findIdx('note', 'catatan');
+        const iLabel = findIdx('label', 'folder');
+        const iTotp = findIdx('totp', 'login_totp');
+        const iPin = findIdx('pin');
+
+        const now = Date.now();
+        const out = [];
+        for (let r = 1; r < lines.length; r++) {
+          const cols = parseCsvLine(lines[r]);
+          const emailRaw = iUser >= 0 ? (cols[iUser] || '').trim() : '';
+          const titleRaw = iTitle >= 0 ? (cols[iTitle] || '').trim() : '';
+          if (!emailRaw && !titleRaw) continue;
+          const emails = emailRaw ? emailRaw.split(',').map((s) => s.trim()).filter(Boolean) : [titleRaw];
+          out.push({
+            id: generateId(),
+            title: titleRaw,
+            email: emails[0],
+            emails,
+            password: iPass >= 0 ? (cols[iPass] || '') : '',
+            url: iUrl >= 0 ? (cols[iUrl] || '').trim() : '',
+            note: iNote >= 0 ? (cols[iNote] || '').trim() : '',
+            label: iLabel >= 0 ? (cols[iLabel] || '').trim() : '',
+            totpSecret: iTotp >= 0 ? (cols[iTotp] || '').trim() : '',
+            pinCode: iPin >= 0 ? (cols[iPin] || '').replace(/\D/g, '') : '',
+            pinned: false,
+            attachments: [],
+            history: [],
+            createdAt: now,
+            updatedAt: now
+          });
+        }
+        return out;
+      }
+
+      // ---------- Render Vault ----------
+      function renderLabelFilters() {
+        const bar = document.getElementById('labelFilterBar');
+        const active = state.entries.filter((e) => !e.deletedAt);
+        const seen = new Set();
+        const labels = ['Semua'];
+        active.forEach((e) => {
+          const l = (e.label || '').trim();
+          if (l && !seen.has(l.toLowerCase())) { seen.add(l.toLowerCase()); labels.push(l); }
+        });
+        if (!labels.includes(state.activeLabel)) state.activeLabel = 'Semua';
+
+        if (state.showTrash) {
+          bar.innerHTML = `<button type="button" id="btnBackFromTrash" class="inline-flex items-center gap-1.5 px-3 h-8 rounded-full text-[12px] font-medium bg-zinc-200/70 dark:bg-white/[0.08] text-zinc-800 dark:text-zinc-200 hover:opacity-80 transition">
+            <i data-lucide="arrow-left" class="w-3.5 h-3.5"></i><span>Kembali</span>
+          </button>`;
+          document.getElementById('btnBackFromTrash').addEventListener('click', () => { state.showTrash = false; renderVault(); });
+          return;
+        }
+
+        bar.innerHTML = labels.map((lbl) => {
+          const isActive = state.activeLabel === lbl;
+          const cls = isActive
+            ? 'bg-[#141413] dark:bg-[#f4f4f2] text-white dark:text-[#141413]'
+            : 'text-zinc-500 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-100 hover:bg-black/[0.04] dark:hover:bg-white/[0.06]';
+          return `<button type="button" data-filter-label="${escapeHtml(lbl)}" class="px-3.5 h-8 rounded-full text-[12px] font-medium whitespace-nowrap transition ${cls}">${escapeHtml(lbl)}</button>`;
+        }).join('');
+      }
+
+      function getFilteredEntries() {
+        return state.entries
+          .filter((item) => {
+            const isDel = Boolean(item.deletedAt);
+            if (state.showTrash !== isDel) return false;
+            if (!state.showTrash && state.activeLabel !== 'Semua' && (item.label || '').trim() !== state.activeLabel) return false;
+            return true;
+          })
+          .sort((a, b) => {
+            if (!state.showTrash && Boolean(b.pinned) !== Boolean(a.pinned)) return b.pinned ? 1 : -1;
+            return (b.updatedAt || b.createdAt || 0) - (a.updatedAt || a.createdAt || 0);
+          });
+      }
+
+      function renderCard(item) {
+        const emails = getEntryEmails(item);
+        const primary = emails[0] || '';
+        const extra = emails.length > 1 ? emails.length - 1 : 0;
+        const brand = getAccountBrand(item);
+        const subParts = [];
+        if (item.title) subParts.push(escapeHtml(item.title));
+        if (item.label && state.activeLabel === 'Semua') subParts.push(escapeHtml(item.label));
+        const subText = subParts.join(' · ');
+
+        return `
+          <article data-open-detail="${escapeHtml(item.id)}" role="button" tabindex="0"
+            class="surface-card group rounded-2xl px-4 py-3.5 flex items-center justify-between gap-3 cursor-pointer transition-all duration-150">
+            <div class="flex items-center gap-3.5 min-w-0 flex-1">
+              <div class="w-10 h-10 rounded-xl flex items-center justify-center shrink-0 ${brand.bgClass}">${brand.svg}</div>
+              <div class="min-w-0 flex-1">
+                <div class="flex items-center gap-1.5 min-w-0">
+                  <span class="text-[14px] font-medium tracking-[-0.01em] truncate ${state.privacyBlur ? 'privacy-blurred' : ''}">${escapeHtml(primary)}</span>
+                  ${extra ? `<span class="px-1.5 py-0.5 rounded-md text-[10px] font-medium bg-zinc-100 dark:bg-white/[0.08] text-zinc-500 dark:text-zinc-400 shrink-0">+${extra}</span>` : ''}
+                  ${item.pinned ? `<span class="w-1.5 h-1.5 rounded-full bg-[#d94f3d]/80 shrink-0" title="Disematkan"></span>` : ''}
+                </div>
+                ${subText ? `<p class="text-[12px] text-zinc-500 dark:text-zinc-400 truncate mt-0.5">${subText}</p>` : ''}
+              </div>
+            </div>
+            <div class="flex items-center gap-1 shrink-0">
+              <button type="button" data-quick-copy="${escapeHtml(primary)}" title="Salin Email" aria-label="Salin Email"
+                class="w-8 h-8 rounded-lg flex items-center justify-center text-zinc-400 hover:text-zinc-900 dark:hover:text-white hover:bg-black/[0.05] dark:hover:bg-white/[0.08] transition">
+                <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+              </button>
+              <i data-lucide="chevron-right" class="w-4 h-4 text-zinc-300 dark:text-zinc-600 group-hover:translate-x-0.5 group-hover:text-zinc-500 dark:group-hover:text-zinc-400 transition"></i>
+            </div>
+          </article>
+        `;
+      }
+
+      function updateAuditIndicator() {
+        const active = state.entries.filter((e) => !e.deletedAt);
+        const passCount = {};
+        let hasIssue = false;
+        active.forEach((e) => {
+          if (e.password && evaluatePasswordStrength(e.password).label === 'Lemah') hasIssue = true;
+          if (e.password) passCount[e.password] = (passCount[e.password] || 0) + 1;
+        });
+        Object.values(passCount).forEach((c) => { if (c > 1) hasIssue = true; });
+        const dot = document.getElementById('auditBadgeDot');
+        if (dot) dot.classList.toggle('hidden', !hasIssue);
+      }
+
+      function renderVault() {
+        renderLabelFilters();
+        const filtered = getFilteredEntries();
+        const container = document.getElementById('vaultContainer');
+        const empty = document.getElementById('emptyState');
+        const trashEntries = state.entries.filter((e) => Boolean(e.deletedAt));
+
+        document.getElementById('trashDot').classList.toggle('hidden', trashEntries.length === 0);
+        const trashBtn = document.getElementById('btnToggleTrash');
+        trashBtn.classList.toggle('border-rose-400/60', state.showTrash);
+        trashBtn.classList.toggle('text-rose-600', state.showTrash);
+        trashBtn.classList.toggle('dark:text-rose-400', state.showTrash);
+
+        document.getElementById('btnAddNewDesktop').classList.toggle('sm:inline-flex', !state.showTrash);
+        document.getElementById('btnAddNewMobile').classList.toggle('hidden', state.showTrash);
+        document.getElementById('btnEmptyAdd').classList.toggle('hidden', state.showTrash);
+
+        const dashSection = document.getElementById('dashboardSection');
+        if (dashSection) dashSection.classList.toggle('hidden', state.showTrash);
+        const activeList = state.entries.filter((e) => !e.deletedAt);
+        const elTotal = document.getElementById('dashTotalAccounts');
+        const elPass = document.getElementById('dashWithPassword');
+        const el2fa = document.getElementById('dashWith2fa');
+        if (elTotal) elTotal.textContent = String(activeList.length);
+        if (elPass) elPass.textContent = String(activeList.filter((e) => Boolean(String(e.password || '').trim())).length);
+        if (el2fa) el2fa.textContent = String(activeList.filter((e) => Boolean(String(e.totpSecret || '').trim())).length);
+
+        updateAuditIndicator();
+        updateBackupIndicators();
+
+        if (filtered.length === 0) {
+          container.innerHTML = '';
+          empty.classList.remove('hidden');
+          document.getElementById('emptyCatArt').innerHTML = state.showTrash ? CAT_TRASH_SVG : CAT_EMPTY_SVG;
+          document.getElementById('emptyStateTitle').textContent = state.showTrash ? 'Sampah kosong' : 'Belum ada akun';
+          document.getElementById('emptyStateDesc').textContent = state.showTrash
+            ? 'Akun yang dihapus akan tampil di sini sebelum dihapus permanen.'
+            : 'Simpan email, password, PIN, 2FA, dan catatan penting Anda dengan rapi.';
+        } else if (state.showTrash) {
+          empty.classList.add('hidden');
+          container.innerHTML = `
+            <section class="space-y-3">
+              <div class="flex items-center justify-between gap-2 px-1">
+                <span class="text-[12px] font-medium text-rose-500">Sampah · ${filtered.length} akun</span>
+                <button type="button" id="btnEmptyTrashNow" class="px-3 h-8 rounded-xl text-[12px] font-medium bg-rose-600 text-white hover:bg-rose-700 transition">Kosongkan Sampah</button>
+              </div>
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+                ${filtered.map((item) => {
+                  const primary = getEntryEmails(item)[0] || '';
+                  const brand = getAccountBrand(item);
+                  return `
+                    <article class="surface-card rounded-2xl px-4 py-3.5 flex items-center justify-between gap-3">
+                      <div class="flex items-center gap-3 min-w-0 flex-1">
+                        <div class="w-10 h-10 rounded-xl flex items-center justify-center shrink-0 ${brand.bgClass}">${brand.svg}</div>
+                        <div class="min-w-0">
+                          <div class="text-[14px] font-medium truncate ${state.privacyBlur ? 'privacy-blurred' : ''}">${escapeHtml(primary)}</div>
+                          <div class="text-[12px] text-zinc-400 truncate">${escapeHtml(item.title || 'Terhapus')}</div>
+                        </div>
+                      </div>
+                      <div class="flex items-center gap-1 shrink-0">
+                        <button type="button" data-trash-action="restore" data-id="${escapeHtml(item.id)}" class="px-2.5 h-8 rounded-lg text-[12px] font-medium bg-zinc-100 dark:bg-white/[0.08] hover:bg-zinc-200 dark:hover:bg-white/[0.14] transition">Pulihkan</button>
+                        <button type="button" data-trash-action="delete" data-id="${escapeHtml(item.id)}" title="Hapus Permanen" class="w-8 h-8 rounded-lg flex items-center justify-center text-rose-500 hover:bg-rose-50 dark:hover:bg-rose-950/40 transition"><i data-lucide="x" class="w-4 h-4"></i></button>
+                      </div>
+                    </article>
+                  `;
+                }).join('')}
+              </div>
+            </section>
+          `;
+          const btnClear = document.getElementById('btnEmptyTrashNow');
+          if (btnClear) {
+            btnClear.addEventListener('click', () => {
+              openConfirm('Kosongkan Sampah?', 'Semua akun di sampah akan dihapus permanen dan tidak bisa dikembalikan.', () => {
+                state.entries = state.entries.filter((e) => !e.deletedAt);
+                saveEntries(); renderVault(); showToast('Sampah dikosongkan', 'success');
+              });
+            });
+          }
+        } else {
+          empty.classList.add('hidden');
+          const pinned = filtered.filter((e) => e.pinned);
+          const others = filtered.filter((e) => !e.pinned);
+          let html = '';
+          if (pinned.length) {
+            html += `<section class="space-y-2.5"><h2 class="text-[11px] font-medium uppercase tracking-wider text-zinc-400 px-1">Disematkan</h2><div class="grid grid-cols-1 md:grid-cols-2 gap-3">${pinned.map(renderCard).join('')}</div></section>`;
+          }
+          if (others.length) {
+            html += `<section class="space-y-2.5">${pinned.length ? `<h2 class="text-[11px] font-medium uppercase tracking-wider text-zinc-400 px-1">Semua Akun</h2>` : ''}<div class="grid grid-cols-1 md:grid-cols-2 gap-3">${others.map(renderCard).join('')}</div></section>`;
+          }
+          container.innerHTML = html;
+        }
+        if (window.lucide) lucide.createIcons();
+      }
+
+      // ---------- Detail Modal (with Password History) ----------
+      function stopTotpTimer() {
+        if (state.totpInterval) { clearInterval(state.totpInterval); state.totpInterval = null; }
+      }
+
+      function openDetailModal(id) {
+        const item = state.entries.find((e) => e.id === id);
+        if (!item) return;
+        state.activeDetailId = id;
+        state.detailPassVisible = false;
+        state.detailPinVisible = false;
+        state.detailTotpVisible = false;
+        state.detailHistoryOpen = false;
+        state.detailHistoryRevealIdx = -1;
+        renderDetailContent(item);
+        document.getElementById('detailModal').classList.remove('hidden');
+      }
+
+      function closeDetailModal() {
+        stopTotpTimer();
+        state.activeDetailId = null;
+        document.getElementById('detailModal').classList.add('hidden');
+      }
+
+      function renderDetailContent(item) {
+        stopTotpTimer();
+        const brand = getAccountBrand(item);
+        const iconEl = document.getElementById('detailBrandIcon');
+        iconEl.className = `w-10 h-10 rounded-xl flex items-center justify-center shrink-0 ${brand.bgClass}`;
+        iconEl.innerHTML = brand.svg;
+
+        const emails = getEntryEmails(item);
+        document.getElementById('detailTitle').textContent = item.title || emails[0] || 'Akun';
+        document.getElementById('detailSubtitle').textContent = item.label || brand.name;
+
+        const pinBtn = document.getElementById('btnDetailPin');
+        pinBtn.classList.toggle('text-[#d94f3d]', Boolean(item.pinned));
+        pinBtn.classList.toggle('text-zinc-400', !item.pinned);
+
+        const st = evaluatePasswordStrength(item.password);
+        document.getElementById('detailMeta').textContent = `Diperbarui ${new Date(item.updatedAt || item.createdAt || Date.now()).toLocaleDateString('id-ID', { day: 'numeric', month: 'short', year: 'numeric' })}`;
+
+        const emailsHtml = emails.map((em) => {
+          const eb = getEmailBrand(em);
+          return `
+            <div class="flex items-center justify-between gap-2.5 py-2 px-3 rounded-xl bg-zinc-50 dark:bg-white/[0.04]">
+              <div class="flex items-center gap-2.5 min-w-0">
+                <div class="w-7 h-7 rounded-lg flex items-center justify-center shrink-0 ${eb.bgClass}">${eb.svg}</div>
+                <span class="text-[13px] truncate ${state.privacyBlur ? 'privacy-blurred' : ''}">${escapeHtml(em)}</span>
+              </div>
+              <button type="button" data-copy-val="${escapeHtml(em)}" data-copy-lbl="Email disalin" class="p-1.5 rounded-lg text-zinc-400 hover:text-zinc-900 dark:hover:text-white hover:bg-black/[0.05] dark:hover:bg-white/[0.08] transition shrink-0">
+                <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+              </button>
+            </div>
+          `;
+        }).join('');
+
+        const passHtml = item.password ? `
+          <div class="space-y-1.5">
+            <div class="flex items-center justify-between">
+              <span class="text-[11px] font-medium uppercase tracking-wider text-zinc-400">Password</span>
+              <span class="text-[11px] font-medium ${st.textClass}">${st.label}</span>
+            </div>
+            <div class="flex items-center justify-between gap-2 py-2.5 px-3 rounded-xl bg-zinc-50 dark:bg-white/[0.04]">
+              <code class="text-[13px] font-mono break-all ${state.privacyBlur && !state.detailPassVisible ? 'privacy-blurred' : ''}">${state.detailPassVisible ? escapeHtml(item.password) : '••••••••••••••••'}</code>
+              <div class="flex items-center gap-0.5 shrink-0">
+                <button type="button" id="btnDetailTogglePass" class="p-1.5 rounded-lg text-zinc-400 hover:text-zinc-900 dark:hover:text-white hover:bg-black/[0.05] dark:hover:bg-white/[0.08] transition"><i data-lucide="${state.detailPassVisible ? 'eye-off' : 'eye'}" class="w-3.5 h-3.5"></i></button>
+                <button type="button" data-copy-val="${escapeHtml(item.password)}" data-copy-lbl="Password disalin (hapus 30 dtk)" data-copy-clear="1" class="p-1.5 rounded-lg text-zinc-400 hover:text-zinc-900 dark:hover:text-white hover:bg-black/[0.05] dark:hover:bg-white/[0.08] transition"><i data-lucide="copy" class="w-3.5 h-3.5"></i></button>
+              </div>
+            </div>
+          </div>
+        ` : '';
+
+        const histArr = Array.isArray(item.history) ? item.history : [];
+        const historyHtml = histArr.length ? `
+          <div class="space-y-1.5">
+            <button type="button" id="btnTogglePassHistory" class="flex items-center justify-between w-full text-left group">
+              <span class="text-[11px] font-medium uppercase tracking-wider text-zinc-400 group-hover:text-zinc-600 dark:group-hover:text-zinc-300 transition">Riwayat Password (${histArr.length})</span>
+              <i data-lucide="${state.detailHistoryOpen ? 'chevron-up' : 'chevron-down'}" class="w-3.5 h-3.5 text-zinc-400"></i>
+            </button>
+            ${state.detailHistoryOpen ? `
+              <div class="space-y-1.5 pt-1">
+                ${histArr.map((h, i) => `
+                  <div class="flex items-center justify-between gap-2 px-3 py-2 rounded-xl bg-zinc-50 dark:bg-white/[0.04]">
+                    <div class="min-w-0">
+                      <code class="text-[12px] font-mono break-all">${state.detailHistoryRevealIdx === i ? escapeHtml(h.password) : '••••••••••••'}</code>
+                      <div class="text-[10px] text-zinc-400 mt-0.5">Diganti ${escapeHtml(formatExactDateTime(h.changedAt))}</div>
+                    </div>
+                    <div class="flex items-center gap-0.5 shrink-0">
+                      <button type="button" data-reveal-hist="${i}" class="p-1.5 rounded-lg text-zinc-400 hover:text-zinc-900 dark:hover:text-white"><i data-lucide="${state.detailHistoryRevealIdx === i ? 'eye-off' : 'eye'}" class="w-3.5 h-3.5"></i></button>
+                      <button type="button" data-copy-val="${escapeHtml(h.password)}" data-copy-lbl="Password lama disalin" data-copy-clear="1" class="p-1.5 rounded-lg text-zinc-400 hover:text-zinc-900 dark:hover:text-white"><i data-lucide="copy" class="w-3.5 h-3.5"></i></button>
+                    </div>
+                  </div>
+                `).join('')}
+              </div>
+            ` : ''}
+          </div>
+        ` : '';
+
+        const pinHtml = item.pinCode ? `
+          <div class="space-y-1.5">
+            <span class="text-[11px] font-medium uppercase tracking-wider text-zinc-400">PIN</span>
+            <div class="flex items-center justify-between gap-2 py-2.5 px-3 rounded-xl bg-zinc-50 dark:bg-white/[0.04]">
+              <div class="flex items-center gap-1.5 font-mono text-[14px]">
+                ${String(item.pinCode).split('').map((d) => `<span class="w-7 h-8 rounded-lg bg-white dark:bg-white/[0.07] border border-black/[0.07] dark:border-white/[0.08] flex items-center justify-center">${state.detailPinVisible ? escapeHtml(d) : '•'}</span>`).join('')}
+              </div>
+              <div class="flex items-center gap-0.5 shrink-0">
+                <button type="button" id="btnDetailTogglePin" class="p-1.5 rounded-lg text-zinc-400 hover:text-zinc-900 dark:hover:text-white"><i data-lucide="${state.detailPinVisible ? 'eye-off' : 'eye'}" class="w-3.5 h-3.5"></i></button>
+                <button type="button" data-copy-val="${escapeHtml(item.pinCode)}" data-copy-lbl="PIN disalin (hapus 30 dtk)" data-copy-clear="1" class="p-1.5 rounded-lg text-zinc-400 hover:text-zinc-900 dark:hover:text-white"><i data-lucide="copy" class="w-3.5 h-3.5"></i></button>
+              </div>
+            </div>
+          </div>
+        ` : '';
+
+        const totpHtml = item.totpSecret ? `
+          <div class="space-y-1.5">
+            <span class="text-[11px] font-medium uppercase tracking-wider text-zinc-400">Autentikasi 2FA / TOTP</span>
+            <div class="p-3 rounded-xl bg-zinc-50 dark:bg-white/[0.04] space-y-2.5">
+              <div class="flex items-center justify-between gap-2">
+                <div class="flex items-center gap-2.5">
+                  <code id="detailTotpCode" class="text-[18px] font-semibold font-mono tracking-[0.2em]">------</code>
+                  <span id="detailTotpTimer" class="text-[11px] font-mono text-zinc-400">--s</span>
+                </div>
+                <button type="button" id="btnCopyTotpLive" class="p-1.5 rounded-lg text-zinc-400 hover:text-zinc-900 dark:hover:text-white"><i data-lucide="copy" class="w-3.5 h-3.5"></i></button>
+              </div>
+              <div class="flex items-center justify-between gap-2 pt-2 border-t border-black/[0.06] dark:border-white/[0.06]">
+                <code class="text-[11px] font-mono text-zinc-500 dark:text-zinc-400 break-all">${state.detailTotpVisible ? escapeHtml(item.totpSecret) : '••••••••••••••••'}</code>
+                <div class="flex items-center gap-0.5 shrink-0">
+                  <button type="button" id="btnDetailToggleTotp" title="Lihat Secret" class="p-1 rounded-md text-zinc-400 hover:text-zinc-900 dark:hover:text-white"><i data-lucide="${state.detailTotpVisible ? 'eye-off' : 'eye'}" class="w-3.5 h-3.5"></i></button>
+                  <button type="button" data-copy-val="${escapeHtml(item.totpSecret)}" data-copy-lbl="Secret 2FA disalin" data-copy-clear="1" title="Salin Secret" class="p-1 rounded-md text-zinc-400 hover:text-zinc-900 dark:hover:text-white"><i data-lucide="key" class="w-3.5 h-3.5"></i></button>
+                </div>
+              </div>
+            </div>
+          </div>
+        ` : '';
+
+        const urlHtml = item.url ? `<div class="space-y-1.5"><span class="text-[11px] font-medium uppercase tracking-wider text-zinc-400">URL Login</span><a href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between gap-2 py-2 px-3 rounded-xl bg-zinc-50 dark:bg-white/[0.04] text-[13px] hover:underline"><span class="truncate">${escapeHtml(item.url)}</span><i data-lucide="external-link" class="w-3.5 h-3.5 text-zinc-400 shrink-0"></i></a></div>` : '';
+        const noteHtml = item.note ? `<div class="space-y-1.5"><span class="text-[11px] font-medium uppercase tracking-wider text-zinc-400">Catatan</span><div class="p-3 rounded-xl bg-zinc-50 dark:bg-white/[0.04] text-[13px] whitespace-pre-wrap leading-relaxed">${escapeHtml(item.note)}</div></div>` : '';
+        const attachHtml = (item.attachments && item.attachments.length) ? `<div class="space-y-1.5"><span class="text-[11px] font-medium uppercase tracking-wider text-zinc-400">Lampiran (${item.attachments.length})</span><div class="space-y-1.5">${item.attachments.map((att) => `<a href="${escapeHtml(att.dataUrl)}" download="${escapeHtml(att.name)}" class="flex items-center justify-between gap-2 px-3 py-2 rounded-xl bg-zinc-50 dark:bg-white/[0.04] text-[12px] hover:bg-zinc-100 dark:hover:bg-white/[0.08] transition"><span class="truncate">${escapeHtml(att.name)}</span><i data-lucide="download" class="w-3.5 h-3.5 text-zinc-400 shrink-0"></i></a>`).join('')}</div></div>` : '';
+
+        document.getElementById('detailBody').innerHTML = `
+          <div class="space-y-1.5"><span class="text-[11px] font-medium uppercase tracking-wider text-zinc-400">Email / Username</span><div class="space-y-1.5">${emailsHtml}</div></div>
+          ${passHtml}${historyHtml}${pinHtml}${totpHtml}${urlHtml}${noteHtml}${attachHtml}
+        `;
+
+        const bp = document.getElementById('btnDetailTogglePass');
+        if (bp) bp.addEventListener('click', () => { state.detailPassVisible = !state.detailPassVisible; renderDetailContent(item); });
+        const bh = document.getElementById('btnTogglePassHistory');
+        if (bh) bh.addEventListener('click', () => { state.detailHistoryOpen = !state.detailHistoryOpen; state.detailHistoryRevealIdx = -1; renderDetailContent(item); });
+        const bpin = document.getElementById('btnDetailTogglePin');
+        if (bpin) bpin.addEventListener('click', () => { state.detailPinVisible = !state.detailPinVisible; renderDetailContent(item); });
+        const bt = document.getElementById('btnDetailToggleTotp');
+        if (bt) bt.addEventListener('click', () => { state.detailTotpVisible = !state.detailTotpVisible; renderDetailContent(item); });
+
+        if (item.totpSecret) {
+          const updateTotp = async () => {
+            const res = await generateTotp(item.totpSecret);
+            const codeEl = document.getElementById('detailTotpCode');
+            const timerEl = document.getElementById('detailTotpTimer');
+            if (!codeEl || !timerEl) return;
+            if (res) { codeEl.textContent = `${res.code.slice(0, 3)} ${res.code.slice(3)}`; timerEl.textContent = `${res.remaining}s`; }
+            else { codeEl.textContent = 'Invalid'; timerEl.textContent = ''; }
+          };
+          updateTotp();
+          state.totpInterval = setInterval(updateTotp, 1000);
+          const bc = document.getElementById('btnCopyTotpLive');
+          if (bc) bc.addEventListener('click', async () => { const res = await generateTotp(item.totpSecret); if (res) copyText(res.code, 'Kode 2FA disalin', true); });
+        }
+        if (window.lucide) lucide.createIcons();
+      }
+
+      // ---------- Form Helpers ----------
+      function renderFormLabelSuggestions() {
+        const container = document.getElementById('formLabelSuggestions');
+        const seen = new Set();
+        const labels = [];
+        state.entries.forEach((e) => {
+          if (e.deletedAt) return;
+          const lbl = (e.label || '').trim();
+          if (lbl && !seen.has(lbl.toLowerCase())) { seen.add(lbl.toLowerCase()); labels.push(lbl); }
+        });
+        if (!labels.length) { container.innerHTML = ''; container.classList.add('hidden'); return; }
+        container.classList.remove('hidden');
+        container.innerHTML = labels.map((lbl) =>
+          `<button type="button" class="preset-label-btn px-2.5 py-1 rounded-lg text-[11px] font-medium bg-zinc-100 dark:bg-white/[0.06] hover:bg-zinc-200 dark:hover:bg-white/[0.12] text-zinc-600 dark:text-zinc-300 transition" data-label="${escapeHtml(lbl)}">${escapeHtml(lbl)}</button>`
+        ).join('');
+      }
+
+      function renderCustomIconPreview() {
+        const preview = document.getElementById('customIconPreview');
+        const removeBtn = document.getElementById('btnRemoveCustomIcon');
+        if (state.formCustomIcon) {
+          preview.innerHTML = `<img src="${state.formCustomIcon}" alt="Ikon SVG" class="w-5 h-5 object-contain" />`;
+          removeBtn.classList.remove('hidden');
+        } else {
+          preview.innerHTML = `<i data-lucide="image" class="w-4 h-4"></i>`;
+          removeBtn.classList.add('hidden');
+          if (window.lucide) lucide.createIcons();
+        }
+      }
+
+      function renderFormEmails() {
+        const container = document.getElementById('formEmailsContainer');
+        container.innerHTML = state.formEmails.map((val, idx) => {
+          const eb = getEmailBrand(val);
+          return `
+            <div class="flex items-center gap-2">
+              <div class="w-9 h-9 rounded-xl flex items-center justify-center shrink-0 ${eb.bgClass}" data-email-brand-idx="${idx}">${eb.svg}</div>
+              <input type="text" data-email-input-idx="${idx}" value="${escapeHtml(val)}" placeholder="nama@email.com"
+                class="flex-1 px-3.5 h-10 rounded-xl text-[13px] bg-zinc-50 dark:bg-white/[0.04] border border-black/[0.08] dark:border-white/[0.08] focus:outline-none focus:ring-2 focus:ring-zinc-900/15 dark:focus:ring-white/20" />
+              ${state.formEmails.length > 1 ? `<button type="button" data-remove-email-idx="${idx}" class="p-2 rounded-lg text-zinc-400 hover:text-rose-500 transition"><i data-lucide="x" class="w-4 h-4"></i></button>` : ''}
+            </div>
+          `;
+        }).join('');
+        if (window.lucide) lucide.createIcons();
+      }
+
+      function renderFormPinBoxes() {
+        const b4 = document.getElementById('btnPinLen4');
+        const b6 = document.getElementById('btnPinLen6');
+        const act = 'bg-white dark:bg-[#1e1e22] text-zinc-900 dark:text-white shadow-2xs';
+        const idle = 'text-zinc-500 dark:text-zinc-400';
+        b4.className = `px-2 py-0.5 rounded-md font-medium transition ${state.formPinLength === 4 ? act : idle}`;
+        b6.className = `px-2 py-0.5 rounded-md font-medium transition ${state.formPinLength === 6 ? act : idle}`;
+        document.getElementById('iconPinVis').setAttribute('data-lucide', state.formPinVisible ? 'eye-off' : 'eye');
+        document.getElementById('formPinBoxes').innerHTML = Array.from({ length: state.formPinLength }, (_, i) => `
+          <input type="${state.formPinVisible ? 'text' : 'password'}" inputmode="numeric" maxlength="1" data-pin-idx="${i}" value="${escapeHtml(state.formPinDigits[i] || '')}"
+            class="pin-digit-input w-10 h-11 rounded-xl text-center text-[15px] font-mono font-semibold bg-zinc-50 dark:bg-white/[0.04] border border-black/[0.08] dark:border-white/[0.08] focus:outline-none focus:ring-2 focus:ring-zinc-900/20 dark:focus:ring-white/25" />
+        `).join('');
+        if (window.lucide) lucide.createIcons();
+      }
+
+      function renderFormAttachments() {
+        const list = document.getElementById('formAttachmentsList');
+        list.innerHTML = state.formAttachments.map((att, idx) => `
+          <div class="flex items-center justify-between gap-2 px-3 py-2 rounded-xl bg-zinc-50 dark:bg-white/[0.04] text-[12px]">
+            <span class="truncate">${escapeHtml(att.name)}</span>
+            <button type="button" data-remove-att-idx="${idx}" class="text-zinc-400 hover:text-rose-500"><i data-lucide="x" class="w-3.5 h-3.5"></i></button>
+          </div>
+        `).join('');
+        if (window.lucide) lucide.createIcons();
+      }
+
+      function updateFormPassStrength() {
+        const res = evaluatePasswordStrength(document.getElementById('fieldPassword').value);
+        const bar = document.getElementById('formPassStrengthBar');
+        const lbl = document.getElementById('formPassStrengthLabel');
+        bar.style.width = `${res.pct}%`;
+        bar.className = `h-full rounded-full transition-all duration-300 ${res.barClass}`;
+        lbl.textContent = res.label;
+        lbl.className = `text-[11px] font-medium min-w-[68px] text-right ${res.textClass}`;
+      }
+
+      function openEntryModal(entry = null) {
+        document.getElementById('entryModalTitle').textContent = entry ? 'Edit Akun' : 'Tambah Akun';
+        document.getElementById('fieldId').value = entry ? entry.id : '';
+        document.getElementById('fieldTitle').value = entry ? (entry.title || '') : '';
+        const existingEmails = entry ? getEntryEmails(entry) : [];
+        state.formEmails = existingEmails.length ? [...existingEmails] : [''];
+        state.formCustomIcon = (entry && entry.customIcon) ? entry.customIcon : null;
+        document.getElementById('fieldPassword').value = entry ? (entry.password || '') : '';
+        document.getElementById('fieldPassword').type = 'password';
+        document.getElementById('iconFormPassEye').setAttribute('data-lucide', 'eye');
+        document.getElementById('fieldLabel').value = entry ? (entry.label || '') : '';
+        document.getElementById('fieldUrl').value = entry ? (entry.url || '') : '';
+        document.getElementById('fieldTotp').value = entry ? (entry.totpSecret || '') : '';
+        document.getElementById('fieldNote').value = entry ? (entry.note || '') : '';
+        const rawPin = entry && entry.pinCode ? String(entry.pinCode).replace(/\D/g, '') : '';
+        state.formPinLength = rawPin.length > 0 && rawPin.length <= 4 ? 4 : 6;
+        state.formPinDigits = Array.from({ length: 6 }, (_, i) => rawPin[i] || '');
+        state.formPinVisible = false;
+        state.formAttachments = entry && Array.isArray(entry.attachments) ? [...entry.attachments] : [];
+
+        renderCustomIconPreview(); renderFormEmails(); renderFormPinBoxes();
+        renderFormLabelSuggestions(); renderFormAttachments(); updateFormPassStrength();
+        document.getElementById('entryModal').classList.remove('hidden');
+        if (window.lucide) lucide.createIcons();
+      }
+
+      function closeEntryModal() { document.getElementById('entryModal').classList.add('hidden'); }
+
+      function openConfirm(title, desc, cb) {
+        document.getElementById('confirmTitle').textContent = title;
+        document.getElementById('confirmDesc').textContent = desc;
+        state.confirmCallback = cb;
+        document.getElementById('confirmModal').classList.remove('hidden');
+      }
+
+      function closeConfirm() {
+        document.getElementById('confirmModal').classList.add('hidden');
+        state.confirmCallback = null;
+      }
+
+      // ---------- Generator & Audit ----------
+      function runGenerator() {
+        const len = parseInt(document.getElementById('genLength').value, 10);
+        document.getElementById('genLengthVal').textContent = len;
+        document.getElementById('genOutput').textContent = generateStrongPassword({
+          len,
+          upper: document.getElementById('genUpper').checked,
+          lower: document.getElementById('genLower').checked,
+          num: document.getElementById('genNum').checked,
+          sym: document.getElementById('genSym').checked
+        });
+      }
+
+      function openAuditModal() {
+        const active = state.entries.filter((e) => !e.deletedAt);
+        const weak = active.filter((e) => e.password && evaluatePasswordStrength(e.password).label === 'Lemah');
+        const map = {};
+        active.forEach((e) => {
+          if (!e.password) return;
+          if (!map[e.password]) map[e.password] = [];
+          map[e.password].push(e);
+        });
+        const reusedGroups = Object.values(map).filter((g) => g.length > 1);
+        const with2fa = active.filter((e) => Boolean(e.totpSecret)).length;
+
+        document.getElementById('auditContent').innerHTML = `
+          <div class="grid grid-cols-3 gap-2.5 text-center">
+            <div class="p-3 rounded-2xl bg-zinc-50 dark:bg-white/[0.04]"><div class="text-[20px] font-semibold">${active.length}</div><div class="text-[11px] text-zinc-400">Total Akun</div></div>
+            <div class="p-3 rounded-2xl bg-zinc-50 dark:bg-white/[0.04]"><div class="text-[20px] font-semibold ${weak.length ? 'text-rose-500' : 'text-emerald-500'}">${weak.length}</div><div class="text-[11px] text-zinc-400">Lemah</div></div>
+            <div class="p-3 rounded-2xl bg-zinc-50 dark:bg-white/[0.04]"><div class="text-[20px] font-semibold">${with2fa}</div><div class="text-[11px] text-zinc-400">Pakai 2FA</div></div>
+          </div>
+          ${weak.length ? `<div class="space-y-1.5"><div class="text-[11px] font-medium uppercase tracking-wider text-rose-500">Password Lemah</div>${weak.map((e) => `<div class="px-3 py-2 rounded-xl bg-rose-50/70 dark:bg-rose-950/30 text-[12px]">${escapeHtml(e.title || getEntryEmails(e)[0])}</div>`).join('')}</div>` : ''}
+          ${reusedGroups.length ? `<div class="space-y-1.5"><div class="text-[11px] font-medium uppercase tracking-wider text-amber-500">Password Duplikat</div>${reusedGroups.map((g) => `<div class="px-3 py-2 rounded-xl bg-amber-50/70 dark:bg-amber-950/30 text-[12px]">${g.map((e) => escapeHtml(e.title || getEntryEmails(e)[0])).join(', ')}</div>`).join('')}</div>` : ''}
+          ${!weak.length && !reusedGroups.length ? `<div class="p-4 rounded-2xl bg-emerald-50/70 dark:bg-emerald-950/30 text-emerald-700 dark:text-emerald-300 text-center text-[13px]">Semua password terlihat kuat dan unik.</div>` : ''}
+        `;
+        document.getElementById('auditModal').classList.remove('hidden');
+      }
+
+      // ---------- Export / Import with Confirmation ----------
+      function exportToJson() {
+        try {
+          const payload = { app: 'NekoPass', version: 2, exportedAt: new Date().toISOString(), entries: state.entries };
+          triggerBlobDownload(new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' }), `nekopass-backup-${new Date().toISOString().slice(0, 10)}.json`);
+          recordBackup('JSON', state.entries.filter((e) => !e.deletedAt).length);
+          showToast('Backup .JSON berhasil diekspor', 'success');
+        } catch (err) { showToast('Gagal mengekspor backup', 'error'); }
+      }
+
+      function exportToCsv(rows) {
+        const headers = Object.keys(rows[0] || { 'Nama Akun': '', 'Email / Username': '', 'Password': '', 'Catatan': '' });
+        const csv = [headers.join(','), ...rows.map((r) => headers.map((h) => `"${String(r[h] || '').replace(/"/g, '""')}"`).join(','))].join('\n');
+        triggerBlobDownload(new Blob(['\uFEFF' + csv], { type: 'text/csv;charset=utf-8;' }), `nekopass-data-${new Date().toISOString().slice(0, 10)}.csv`);
+        recordBackup('CSV', rows.length);
+        showToast('Data diekspor sebagai .CSV', 'success');
+      }
+
+      function exportToExcel() {
+        const rows = state.entries.map((e, i) => ({
+          'No': i + 1, 'Nama Akun': e.title || '', 'Email / Username': getEntryEmails(e).join(', '),
+          'Password': e.password || '', 'PIN': e.pinCode || '', 'Label': e.label || '',
+          'URL': e.url || '', 'Catatan': (e.note || '').slice(0, 32000)
+        }));
+        if (window.XLSX && XLSX.utils) {
+          try {
+            const ws = XLSX.utils.json_to_sheet(rows);
+            const wb = XLSX.utils.book_new();
+            XLSX.utils.book_append_sheet(wb, ws, 'NekoPass');
+            XLSX.writeFile(wb, `nekopass-data-${new Date().toISOString().slice(0, 10)}.xlsx`);
+            recordBackup('Excel', state.entries.filter((e) => !e.deletedAt).length);
+            showToast('File Excel (.xlsx) berhasil diekspor', 'success');
+          } catch (err) { exportToCsv(rows); }
+        } else { exportToCsv(rows); }
+      }
+
+      function openImportConfirm(arr, sourceLabel) {
+        if (!Array.isArray(arr) || !arr.length) {
+          showToast('Tidak ada data akun yang ditemukan di file tersebut', 'error');
+          return;
+        }
+        state.pendingImportData = arr;
+        state.pendingImportSource = sourceLabel;
+        document.getElementById('importSummaryCount').textContent = `${arr.length} akun ditemukan`;
+        document.getElementById('importSummarySource').textContent = `Sumber: ${sourceLabel}`;
+        document.getElementById('importConfirmModal').classList.remove('hidden');
+      }
+
+      function applyImport(mode) {
+        const arr = state.pendingImportData;
+        if (!Array.isArray(arr)) return;
+        if (mode === 'replace') {
+          state.entries = arr.map((raw) => ({ ...raw, id: raw.id || generateId() }));
+          showToast(`${state.entries.length} akun menggantikan data lama`, 'success');
+        } else {
+          const existingIds = new Set(state.entries.map((e) => e.id));
+          let added = 0;
+          arr.forEach((raw) => {
+            if (!raw || typeof raw !== 'object') return;
+            const id = raw.id && !existingIds.has(raw.id) ? raw.id : generateId();
+            state.entries.push({ ...raw, id });
+            existingIds.add(id);
+            added++;
+          });
+          showToast(`${added} akun digabungkan`, 'success');
+        }
+        state.pendingImportData = null;
+        document.getElementById('importConfirmModal').classList.add('hidden');
+        saveEntries();
+        renderVault();
+      }
+
+      // ---------- Events ----------
+      function bindEvents() {
+        const dropdown = document.getElementById('headerMenuDropdown');
+        const btnMenu = document.getElementById('btnHeaderMenu');
+        btnMenu.addEventListener('click', (e) => { e.stopPropagation(); dropdown.classList.toggle('hidden'); });
+        document.addEventListener('click', (e) => { if (!dropdown.contains(e.target) && !btnMenu.contains(e.target)) dropdown.classList.add('hidden'); });
+
+        ['click', 'keydown', 'touchstart'].forEach((ev) => document.addEventListener(ev, resetIdleTimer, { passive: true }));
+
+        document.getElementById('btnQuickLock').addEventListener('click', lockApp);
+        document.getElementById('btnThemeToggle').addEventListener('click', () => { toggleTheme(); dropdown.classList.add('hidden'); });
+        document.getElementById('btnPrivacyBlur').addEventListener('click', () => {
+          state.privacyBlur = !state.privacyBlur;
+          const btn = document.getElementById('btnPrivacyBlur');
+          btn.classList.toggle('bg-black/[0.06]', state.privacyBlur);
+          btn.classList.toggle('dark:bg-white/[0.1]', state.privacyBlur);
+          btn.classList.toggle('text-zinc-900', state.privacyBlur);
+          btn.classList.toggle('dark:text-white', state.privacyBlur);
+          renderVault();
+          showToast(state.privacyBlur ? 'Mode Privasi aktif' : 'Mode Privasi nonaktif', 'info');
+        });
+
+        // Lock screen numpad & physical keyboard support
+        let lockChecking = false;
+        async function handleLockInput(k) {
+          if (!state.isLocked || lockChecking) return;
+          document.getElementById('lockErrorText').classList.add('hidden');
+          if (k === 'clear') state.lockBuffer = '';
+          else if (k === 'back') state.lockBuffer = state.lockBuffer.slice(0, -1);
+          else if (/^[0-9]$/.test(k) && state.lockBuffer.length < state.lockConfig.pinLength) state.lockBuffer += k;
+          else return;
+          renderLockDots();
+          if (state.lockBuffer.length === state.lockConfig.pinLength) {
+            lockChecking = true;
+            const h = await hashPin(state.lockBuffer);
+            if (h === state.lockConfig.pinHash) {
+              lockChecking = false;
+              unlockApp();
+            } else {
+              document.getElementById('lockErrorText').classList.remove('hidden');
+              const dots = document.getElementById('lockPinDots');
+              dots.classList.add('animate-shake');
+              setTimeout(() => {
+                dots.classList.remove('animate-shake');
+                state.lockBuffer = '';
+                renderLockDots();
+                lockChecking = false;
+              }, 340);
+            }
+          }
+        }
+
+        document.getElementById('lockScreenOverlay').addEventListener('click', (e) => {
+          const btn = e.target.closest('[data-numpad]');
+          if (!btn) return;
+          handleLockInput(btn.getAttribute('data-numpad'));
+        });
+
+        // Global keyboard handler: PIN input on lock screen & Esc to close modals/dropdown
+        function closeTopmostOverlay() {
+          const isVisible = (id) => {
+            const el = document.getElementById(id);
+            return el && !el.classList.contains('hidden');
+          };
+          if (isVisible('confirmModal')) { closeConfirm(); return true; }
+          if (isVisible('decryptModal')) {
+            state.pendingEncryptedPayload = null;
+            document.getElementById('decryptModal').classList.add('hidden');
+            return true;
+          }
+          if (isVisible('importConfirmModal')) {
+            state.pendingImportData = null;
+            document.getElementById('importConfirmModal').classList.add('hidden');
+            return true;
+          }
+          if (isVisible('exportJsonModal')) { document.getElementById('exportJsonModal').classList.add('hidden'); return true; }
+          if (isVisible('lockSettingsModal')) { document.getElementById('lockSettingsModal').classList.add('hidden'); return true; }
+          if (isVisible('backupHistoryModal')) { document.getElementById('backupHistoryModal').classList.add('hidden'); return true; }
+          if (isVisible('auditModal')) { document.getElementById('auditModal').classList.add('hidden'); return true; }
+          if (isVisible('generatorModal')) { document.getElementById('generatorModal').classList.add('hidden'); return true; }
+          if (isVisible('infoModal')) { document.getElementById('infoModal').classList.add('hidden'); return true; }
+          if (isVisible('entryModal')) { closeEntryModal(); return true; }
+          if (isVisible('detailModal')) { closeDetailModal(); return true; }
+          if (isVisible('headerMenuDropdown')) { document.getElementById('headerMenuDropdown').classList.add('hidden'); return true; }
+          return false;
+        }
+
+        document.addEventListener('keydown', (e) => {
+          if (e.ctrlKey || e.metaKey || e.altKey) return;
+          if (state.isLocked) {
+            if (e.key >= '0' && e.key <= '9') {
+              e.preventDefault();
+              handleLockInput(e.key);
+            } else if (e.key === 'Backspace') {
+              e.preventDefault();
+              handleLockInput('back');
+            } else if (e.key === 'Escape' || e.key === 'Delete') {
+              e.preventDefault();
+              handleLockInput('clear');
+            }
+            return;
+          }
+          if (e.key === 'Escape') {
+            if (closeTopmostOverlay()) {
+              e.preventDefault();
+            }
+          }
+        });
+
+        // Lock settings modal
+        document.getElementById('btnOpenLockSettings').addEventListener('click', () => {
+          dropdown.classList.add('hidden');
+          document.getElementById('lockNewPin').value = '';
+          document.getElementById('lockIdleSelect').value = String(state.lockConfig.idleMinutes || 0);
+          document.getElementById('btnDisableLock').classList.toggle('hidden', !state.lockConfig.enabled);
+          document.getElementById('lockSettingsModal').classList.remove('hidden');
+        });
+        document.getElementById('btnCloseLockSettings').addEventListener('click', () => document.getElementById('lockSettingsModal').classList.add('hidden'));
+        document.getElementById('btnDisableLock').addEventListener('click', () => {
+          state.lockConfig = { enabled: false, pinHash: '', pinLength: 4, idleMinutes: 5 };
+          saveMeta(); updateLockUi();
+          document.getElementById('lockSettingsModal').classList.add('hidden');
+          showToast('Kunci layar dimatikan', 'info');
+        });
+        document.getElementById('btnSaveLockSettings').addEventListener('click', async () => {
+          const pin = document.getElementById('lockNewPin').value.replace(/\D/g, '');
+          const idle = parseInt(document.getElementById('lockIdleSelect').value, 10) || 0;
+          if (!state.lockConfig.enabled && (pin.length < 4 || pin.length > 6)) {
+            showToast('Masukkan PIN 4 sampai 6 digit angka', 'error'); return;
+          }
+          if (pin) {
+            if (pin.length < 4 || pin.length > 6) { showToast('PIN harus 4 sampai 6 digit angka', 'error'); return; }
+            state.lockConfig.pinHash = await hashPin(pin);
+            state.lockConfig.pinLength = pin.length;
+            state.lockConfig.enabled = true;
+          }
+          state.lockConfig.idleMinutes = idle;
+          saveMeta(); updateLockUi(); resetIdleTimer();
+          document.getElementById('lockSettingsModal').classList.add('hidden');
+          showToast('Pengaturan kunci disimpan', 'success');
+        });
+
+        // Backup History Modal
+        document.getElementById('btnOpenBackupHistory').addEventListener('click', () => { dropdown.classList.add('hidden'); openBackupHistoryModal(); });
+        document.getElementById('btnCloseBackupHistory').addEventListener('click', () => document.getElementById('backupHistoryModal').classList.add('hidden'));
+        document.getElementById('btnClearBackupHistory').addEventListener('click', () => {
+          state.backupHistory = [];
+          saveMeta(); updateBackupIndicators(); openBackupHistoryModal();
+          showToast('Riwayat backup dibersihkan', 'info');
+        });
+        document.getElementById('btnQuickBackupJson').addEventListener('click', () => {
+          document.getElementById('backupHistoryModal').classList.add('hidden');
+          exportToJson();
+        });
+
+        // Trash & Filters
+        document.getElementById('btnToggleTrash').addEventListener('click', () => { state.showTrash = !state.showTrash; renderVault(); });
+        document.getElementById('labelFilterBar').addEventListener('click', (e) => {
+          const btn = e.target.closest('[data-filter-label]');
+          if (!btn) return;
+          state.activeLabel = btn.getAttribute('data-filter-label');
+          renderVault();
+        });
+
+        document.getElementById('vaultContainer').addEventListener('click', (e) => {
+          const copyBtn = e.target.closest('[data-quick-copy]');
+          if (copyBtn) { e.stopPropagation(); copyText(copyBtn.getAttribute('data-quick-copy'), 'Email disalin'); return; }
+          const trashBtn = e.target.closest('[data-trash-action]');
+          if (trashBtn) {
+            e.stopPropagation();
+            const id = trashBtn.getAttribute('data-id');
+            if (trashBtn.getAttribute('data-trash-action') === 'restore') {
+              const t = state.entries.find((x) => x.id === id);
+              if (t) { delete t.deletedAt; saveEntries(); renderVault(); showToast('Akun dipulihkan', 'success'); }
+            } else {
+              openConfirm('Hapus Permanen?', 'Akun ini akan dihapus selamanya dari perangkat Anda.', () => {
+                state.entries = state.entries.filter((x) => x.id !== id);
+                saveEntries(); renderVault(); showToast('Akun dihapus permanen', 'success');
+              });
+            }
+            return;
+          }
+          const card = e.target.closest('[data-open-detail]');
+          if (card) openDetailModal(card.getAttribute('data-open-detail'));
+        });
+
+        ['btnAddNewDesktop', 'btnAddNewMobile', 'btnEmptyAdd'].forEach((id) => document.getElementById(id).addEventListener('click', () => openEntryModal()));
+
+        // Detail modal
+        document.getElementById('btnCloseDetail').addEventListener('click', closeDetailModal);
+        document.getElementById('detailModal').addEventListener('click', (e) => {
+          if (e.target.id === 'detailModal') closeDetailModal();
+          const rev = e.target.closest('[data-reveal-hist]');
+          if (rev) {
+            const idx = parseInt(rev.getAttribute('data-reveal-hist'), 10);
+            state.detailHistoryRevealIdx = state.detailHistoryRevealIdx === idx ? -1 : idx;
+            const item = state.entries.find((x) => x.id === state.activeDetailId);
+            if (item) renderDetailContent(item);
+            return;
+          }
+          const cp = e.target.closest('[data-copy-val]');
+          if (cp) copyText(cp.getAttribute('data-copy-val'), cp.getAttribute('data-copy-lbl') || 'Disalin', cp.hasAttribute('data-copy-clear'));
+        });
+        document.getElementById('btnDetailEdit').addEventListener('click', () => {
+          const item = state.entries.find((e) => e.id === state.activeDetailId);
+          if (!item) return;
+          closeDetailModal(); openEntryModal(item);
+        });
+        document.getElementById('btnDetailPin').addEventListener('click', () => {
+          const item = state.entries.find((e) => e.id === state.activeDetailId);
+          if (!item) return;
+          item.pinned = !item.pinned; saveEntries(); renderDetailContent(item); renderVault();
+          showToast(item.pinned ? 'Akun disematkan' : 'Semat dilepas', 'info');
+        });
+        document.getElementById('btnDetailDelete').addEventListener('click', () => {
+          const item = state.entries.find((e) => e.id === state.activeDetailId);
+          if (!item) return;
+          item.deletedAt = Date.now(); saveEntries(); closeDetailModal(); renderVault();
+          showToast('Dipindahkan ke Sampah', 'info');
+        });
+
+        // Entry Form
+        document.getElementById('btnCloseEntryModal').addEventListener('click', closeEntryModal);
+        document.getElementById('btnCancelEntry').addEventListener('click', closeEntryModal);
+        document.getElementById('entryModal').addEventListener('click', (e) => { if (e.target.id === 'entryModal') closeEntryModal(); });
+
+        document.getElementById('btnUploadCustomIcon').addEventListener('click', () => document.getElementById('inputCustomIconFile').click());
+        document.getElementById('btnRemoveCustomIcon').addEventListener('click', () => { state.formCustomIcon = null; renderCustomIconPreview(); });
+        document.getElementById('inputCustomIconFile').addEventListener('change', (e) => {
+          const file = e.target.files && e.target.files[0];
+          if (!file) return;
+          if (!(file.type === 'image/svg+xml' || file.name.toLowerCase().endsWith('.svg'))) {
+            showToast('Hanya file .svg yang didukung', 'error'); e.target.value = ''; return;
+          }
+          const reader = new FileReader();
+          reader.onload = () => {
+            const raw = String(reader.result || '').trim();
+            if (!/<svg[\s>]/i.test(raw) || !/<\/svg>/i.test(raw)) { showToast('File SVG tidak valid', 'error'); return; }
+            const clean = raw.replace(/<script[\s\S]*?<\/script>/gi, '').replace(/\son\w+\s*=\s*("[^"]*"|'[^']*'|[^\s>]+)/gi, '');
+            state.formCustomIcon = `data:image/svg+xml;base64,${btoa(unescape(encodeURIComponent(clean)))}`;
+            renderCustomIconPreview(); showToast('Ikon SVG ditambahkan', 'success');
+          };
+          reader.readAsText(file); e.target.value = '';
+        });
+
+        document.getElementById('btnAddEmailRow').addEventListener('click', () => { state.formEmails.push(''); renderFormEmails(); });
+        document.getElementById('formEmailsContainer').addEventListener('input', (e) => {
+          const inp = e.target.closest('[data-email-input-idx]');
+          if (!inp) return;
+          const idx = parseInt(inp.getAttribute('data-email-input-idx'), 10);
+          state.formEmails[idx] = inp.value;
+          const b = document.querySelector(`[data-email-brand-idx="${idx}"]`);
+          if (b) { const eb = getEmailBrand(inp.value); b.className = `w-9 h-9 rounded-xl flex items-center justify-center shrink-0 ${eb.bgClass}`; b.innerHTML = eb.svg; }
+        });
+        document.getElementById('formEmailsContainer').addEventListener('click', (e) => {
+          const btn = e.target.closest('[data-remove-email-idx]');
+          if (!btn) return;
+          state.formEmails.splice(parseInt(btn.getAttribute('data-remove-email-idx'), 10), 1); renderFormEmails();
+        });
+
+        document.getElementById('fieldPassword').addEventListener('input', updateFormPassStrength);
+        document.getElementById('btnToggleFormPass').addEventListener('click', () => {
+          const inp = document.getElementById('fieldPassword');
+          const show = inp.type === 'password';
+          inp.type = show ? 'text' : 'password';
+          document.getElementById('iconFormPassEye').setAttribute('data-lucide', show ? 'eye-off' : 'eye');
+          if (window.lucide) lucide.createIcons();
+        });
+        document.getElementById('btnInlineGenPass').addEventListener('click', () => {
+          document.getElementById('fieldPassword').value = generateStrongPassword();
+          document.getElementById('fieldPassword').type = 'text';
+          document.getElementById('iconFormPassEye').setAttribute('data-lucide', 'eye-off');
+          updateFormPassStrength(); if (window.lucide) lucide.createIcons();
+        });
+
+        document.getElementById('btnPinLen4').addEventListener('click', () => { state.formPinLength = 4; renderFormPinBoxes(); });
+        document.getElementById('btnPinLen6').addEventListener('click', () => { state.formPinLength = 6; renderFormPinBoxes(); });
+        document.getElementById('btnTogglePinVis').addEventListener('click', () => { state.formPinVisible = !state.formPinVisible; renderFormPinBoxes(); });
+        document.getElementById('formPinBoxes').addEventListener('input', (e) => {
+          const inp = e.target.closest('[data-pin-idx]');
+          if (!inp) return;
+          const idx = parseInt(inp.getAttribute('data-pin-idx'), 10);
+          const v = inp.value.replace(/\D/g, '').slice(-1);
+          inp.value = v; state.formPinDigits[idx] = v;
+          if (v && idx + 1 < state.formPinLength) { const nxt = document.querySelector(`[data-pin-idx="${idx + 1}"]`); if (nxt) nxt.focus(); }
+        });
+        document.getElementById('formPinBoxes').addEventListener('keydown', (e) => {
+          const inp = e.target.closest('[data-pin-idx]');
+          if (!inp) return;
+          const idx = parseInt(inp.getAttribute('data-pin-idx'), 10);
+          if (e.key === 'Backspace' && !inp.value && idx > 0) { const prev = document.querySelector(`[data-pin-idx="${idx - 1}"]`); if (prev) prev.focus(); }
+        });
+
+        document.getElementById('formLabelSuggestions').addEventListener('click', (e) => {
+          const btn = e.target.closest('.preset-label-btn');
+          if (btn) document.getElementById('fieldLabel').value = btn.getAttribute('data-label');
+        });
+
+        document.getElementById('btnTriggerFileUpload').addEventListener('click', () => document.getElementById('fieldFiles').click());
+        document.getElementById('fieldFiles').addEventListener('change', (e) => {
+          Array.from(e.target.files || []).forEach((file) => {
+            if (file.size > 10 * 1024 * 1024) { showToast(`File "${file.name}" melebihi 10 MB`, 'error'); return; }
+            const reader = new FileReader();
+            reader.onload = () => { state.formAttachments.push({ name: file.name, type: file.type, dataUrl: reader.result }); renderFormAttachments(); };
+            reader.readAsDataURL(file);
+          });
+          e.target.value = '';
+        });
+        document.getElementById('formAttachmentsList').addEventListener('click', (e) => {
+          const btn = e.target.closest('[data-remove-att-idx]');
+          if (!btn) return;
+          state.formAttachments.splice(parseInt(btn.getAttribute('data-remove-att-idx'), 10), 1); renderFormAttachments();
+        });
+
+        document.getElementById('entryForm').addEventListener('submit', (e) => {
+          e.preventDefault();
+          const emails = state.formEmails.map((s) => s.trim()).filter(Boolean);
+          if (!emails.length) { showToast('Minimal isi satu email atau username', 'error'); return; }
+          const id = document.getElementById('fieldId').value;
+          const now = Date.now();
+          const newPass = document.getElementById('fieldPassword').value;
+          const existing = id ? state.entries.find((x) => x.id === id) : null;
+
+          let history = existing && Array.isArray(existing.history) ? [...existing.history] : [];
+          if (existing && existing.password && existing.password !== newPass) {
+            history.unshift({ password: existing.password, changedAt: now });
+            if (history.length > 10) history = history.slice(0, 10);
+          }
+
+          const entryData = {
+            id: id || generateId(),
+            title: document.getElementById('fieldTitle').value.trim(),
+            customIcon: state.formCustomIcon || null,
+            email: emails[0], emails,
+            password: newPass,
+            pinCode: state.formPinDigits.slice(0, state.formPinLength).join('').trim(),
+            totpSecret: document.getElementById('fieldTotp').value.trim(),
+            url: document.getElementById('fieldUrl').value.trim(),
+            label: document.getElementById('fieldLabel').value.trim(),
+            note: document.getElementById('fieldNote').value.trim(),
+            pinned: existing ? Boolean(existing.pinned) : false,
+            attachments: state.formAttachments,
+            history,
+            createdAt: existing ? (existing.createdAt || now) : now,
+            updatedAt: now
+          };
+          if (existing) { Object.assign(existing, entryData); showToast('Perubahan disimpan', 'success'); }
+          else { state.entries.unshift(entryData); showToast('Akun ditambahkan', 'success'); }
+          saveEntries(); closeEntryModal(); renderVault();
+        });
+
+        // Generator & Audit
+        document.getElementById('btnOpenGenerator').addEventListener('click', () => { dropdown.classList.add('hidden'); runGenerator(); document.getElementById('generatorModal').classList.remove('hidden'); });
+        document.getElementById('btnCloseGenerator').addEventListener('click', () => document.getElementById('generatorModal').classList.add('hidden'));
+        document.getElementById('btnGenRegenerate').addEventListener('click', runGenerator);
+        document.getElementById('btnGenCopy').addEventListener('click', () => copyText(document.getElementById('genOutput').textContent, 'Password disalin', true));
+        ['genLength', 'genUpper', 'genLower', 'genNum', 'genSym'].forEach((id) => document.getElementById(id).addEventListener('input', runGenerator));
+
+        document.getElementById('btnOpenAudit').addEventListener('click', () => { dropdown.classList.add('hidden'); openAuditModal(); });
+        document.getElementById('btnCloseAudit').addEventListener('click', () => document.getElementById('auditModal').classList.add('hidden'));
+
+        // Export / Import
+        document.getElementById('btnExportJson').addEventListener('click', () => { dropdown.classList.add('hidden'); document.getElementById('exportEncryptPass').value = ''; document.getElementById('exportJsonModal').classList.remove('hidden'); });
+        document.getElementById('btnCloseExportJson').addEventListener('click', () => document.getElementById('exportJsonModal').classList.add('hidden'));
+        document.getElementById('btnConfirmExportEncrypted').addEventListener('click', async () => {
+          const pass = document.getElementById('exportEncryptPass').value;
+          document.getElementById('exportJsonModal').classList.add('hidden');
+          if (!pass) { exportToJson(); return; }
+          try {
+            const encrypted = await encryptJsonPayload({ app: 'NekoPass', version: 2, entries: state.entries }, pass);
+            triggerBlobDownload(new Blob([JSON.stringify(encrypted, null, 2)], { type: 'application/json' }), `nekopass-encrypted-${new Date().toISOString().slice(0, 10)}.json`);
+            recordBackup('JSON (AES)', state.entries.filter((e) => !e.deletedAt).length);
+            showToast('Backup .JSON terenkripsi berhasil diekspor', 'success');
+          } catch (err) {
+            showToast(err && err.message === 'SUBTLE_UNAVAILABLE' ? 'Enkripsi butuh HTTPS/localhost' : 'Gagal mengenkripsi backup', 'error');
+          }
+        });
+        document.getElementById('btnExportExcel').addEventListener('click', () => { dropdown.classList.add('hidden'); exportToExcel(); });
+        document.getElementById('btnImportTrigger').addEventListener('click', () => { dropdown.classList.add('hidden'); document.getElementById('inputImportFile').click(); });
+        document.getElementById('inputImportFile').addEventListener('change', (e) => {
+          const file = e.target.files && e.target.files[0];
+          if (!file) return;
+          const isCsv = file.name.toLowerCase().endsWith('.csv') || file.type === 'text/csv';
+          const reader = new FileReader();
+          reader.onload = () => {
+            const text = String(reader.result || '');
+            if (isCsv) {
+              openImportConfirm(parseCsvToEntries(text), `CSV (${file.name})`);
+              return;
+            }
+            try {
+              const parsed = JSON.parse(text);
+              if (parsed && parsed.encrypted && parsed.data) {
+                state.pendingEncryptedPayload = parsed;
+                document.getElementById('decryptPassInput').value = '';
+                document.getElementById('decryptModal').classList.remove('hidden');
+              } else if (Array.isArray(parsed)) {
+                openImportConfirm(parsed, `JSON (${file.name})`);
+              } else if (parsed && Array.isArray(parsed.entries)) {
+                openImportConfirm(parsed.entries, `${parsed.app || 'JSON'} (${file.name})`);
+              } else { showToast('Format file backup tidak dikenali', 'error'); }
+            } catch (err) { showToast('File JSON tidak valid', 'error'); }
+          };
+          reader.readAsText(file); e.target.value = '';
+        });
+
+        document.getElementById('btnCancelDecrypt').addEventListener('click', () => { state.pendingEncryptedPayload = null; document.getElementById('decryptModal').classList.add('hidden'); });
+        document.getElementById('btnConfirmDecrypt').addEventListener('click', async () => {
+          const pass = document.getElementById('decryptPassInput').value;
+          if (!pass || !state.pendingEncryptedPayload) return;
+          try {
+            const plain = await decryptJsonPayload(state.pendingEncryptedPayload, pass);
+            state.pendingEncryptedPayload = null;
+            document.getElementById('decryptModal').classList.add('hidden');
+            openImportConfirm(plain.entries || plain, 'JSON Terenkripsi');
+          } catch (err) { showToast('Sandi salah atau file rusak', 'error'); }
+        });
+
+        document.getElementById('btnCancelImportConfirm').addEventListener('click', () => { state.pendingImportData = null; document.getElementById('importConfirmModal').classList.add('hidden'); });
+        document.getElementById('btnImportMerge').addEventListener('click', () => applyImport('merge'));
+        document.getElementById('btnImportReplace').addEventListener('click', () => {
+          openConfirm('Ganti Semua Data?', 'Data saat ini akan digantikan seluruhnya oleh file impor.', () => applyImport('replace'));
+        });
+
+        // FAQ & Privacy Modal
+        function openInfoModal(tab = 'faq') {
+          const isFaq = tab === 'faq';
+          const actCls = 'px-3.5 py-1.5 rounded-lg transition bg-white dark:bg-[#1e1e22] text-zinc-900 dark:text-white shadow-2xs';
+          const idleCls = 'px-3.5 py-1.5 rounded-lg transition text-zinc-500 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-white';
+          document.getElementById('panelFaq').classList.toggle('hidden', !isFaq);
+          document.getElementById('panelPrivacy').classList.toggle('hidden', isFaq);
+          document.getElementById('tabBtnFaq').className = isFaq ? actCls : idleCls;
+          document.getElementById('tabBtnPrivacy').className = isFaq ? idleCls : actCls;
+          document.getElementById('infoModal').classList.remove('hidden');
+          if (window.lucide) lucide.createIcons();
+        }
+        document.getElementById('btnFooterFaq').addEventListener('click', () => openInfoModal('faq'));
+        document.getElementById('btnFooterPrivacy').addEventListener('click', () => openInfoModal('privacy'));
+        document.getElementById('btnCloseInfoModal').addEventListener('click', () => document.getElementById('infoModal').classList.add('hidden'));
+        document.getElementById('infoModal').addEventListener('click', (e) => { if (e.target.id === 'infoModal') document.getElementById('infoModal').classList.add('hidden'); });
+        document.getElementById('tabBtnFaq').addEventListener('click', () => openInfoModal('faq'));
+        document.getElementById('tabBtnPrivacy').addEventListener('click', () => openInfoModal('privacy'));
+
+        document.getElementById('btnConfirmCancel').addEventListener('click', closeConfirm);
+        document.getElementById('btnConfirmOk').addEventListener('click', () => { const cb = state.confirmCallback; closeConfirm(); if (cb) cb(); });
+      }
+
+      // Init
+      registerInlineManifest();
+      initTheme();
+      bindEvents();
+      loadAllData().then(() => {
+        updateLockUi();
+        renderVault();
+        if (state.lockConfig.enabled) lockApp();
+      });
+    })();
+  </script>
+</body>
+</html>

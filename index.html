@@ -84,6 +84,53 @@
     .dark .hairline-b { border-bottom: 1px solid rgba(255, 255, 255, 0.07); }
     .hairline-t { border-top: 1px solid rgba(20, 20, 19, 0.07); }
     .dark .hairline-t { border-top: 1px solid rgba(255, 255, 255, 0.07); }
+
+    /* AMOLED Theme Overrides (True #000000 Pitch Black) */
+    html.amoled body {
+      background-color: #000000;
+      color: #f4f4f2;
+    }
+    html.amoled .surface-card {
+      background-color: #000000;
+      border-color: rgba(255, 255, 255, 0.12);
+      box-shadow: none;
+    }
+    html.amoled .surface-card:hover {
+      background-color: #0b0b0c;
+      border-color: rgba(255, 255, 255, 0.22);
+    }
+    html.amoled header,
+    html.amoled footer {
+      background-color: rgba(0, 0, 0, 0.88) !important;
+    }
+    html.amoled #lockScreenOverlay {
+      background-color: #000000 !important;
+    }
+    html.amoled #headerMenuDropdown,
+    html.amoled #detailModal > div,
+    html.amoled #entryModal > form,
+    html.amoled #generatorModal > div,
+    html.amoled #auditModal > div,
+    html.amoled #backupHistoryModal > div,
+    html.amoled #lockSettingsModal > div,
+    html.amoled #importConfirmModal > div,
+    html.amoled #exportJsonModal > div,
+    html.amoled #decryptModal > div,
+    html.amoled #confirmModal > div,
+    html.amoled #infoModal > div {
+      background-color: #050506 !important;
+      border-color: rgba(255, 255, 255, 0.12) !important;
+    }
+    html.amoled #detailModal .sticky,
+    html.amoled #entryModal .sticky {
+      background-color: rgba(5, 5, 6, 0.96) !important;
+    }
+    html.amoled #btnToggleTrash {
+      background-color: #000000 !important;
+      border-color: rgba(255, 255, 255, 0.12) !important;
+    }
+    html.amoled .hairline-b { border-bottom-color: rgba(255, 255, 255, 0.1); }
+    html.amoled .hairline-t { border-top-color: rgba(255, 255, 255, 0.1); }
   </style>
 </head>
 <body class="min-h-screen flex flex-col selection:bg-zinc-900 selection:text-white dark:selection:bg-white dark:selection:text-zinc-900">
@@ -183,13 +230,17 @@
               </span>
               <span id="lockStatusBadge" class="text-[10px] font-medium text-zinc-400">Mati</span>
             </button>
-            <button id="btnThemeToggle" type="button"
-              class="w-full flex items-center justify-between gap-2.5 px-3 py-2 rounded-xl text-[13px] text-zinc-700 dark:text-zinc-200 hover:bg-zinc-100 dark:hover:bg-white/[0.06] transition text-left">
-              <span class="flex items-center gap-2.5">
-                <i id="iconThemeMenu" data-lucide="moon" class="w-4 h-4 text-zinc-400"></i>
-                <span id="labelThemeMenu">Mode Gelap</span>
-              </span>
-            </button>
+            <div class="px-2.5 py-2 space-y-1.5">
+              <div class="flex items-center gap-2 text-[12px] text-zinc-500 dark:text-zinc-400 px-0.5">
+                <i id="iconThemeMenu" data-lucide="sun-moon" class="w-3.5 h-3.5 text-zinc-400"></i>
+                <span>Tema</span>
+              </div>
+              <div id="themeSegmented" class="grid grid-cols-3 gap-1 p-1 rounded-xl bg-zinc-100 dark:bg-white/[0.06] text-[11px] font-medium">
+                <button type="button" data-theme-choice="light" class="py-1.5 rounded-lg transition text-center">Light</button>
+                <button type="button" data-theme-choice="dark" class="py-1.5 rounded-lg transition text-center">Dark</button>
+                <button type="button" data-theme-choice="amoled" class="py-1.5 rounded-lg transition text-center">Amoled</button>
+              </div>
+            </div>
 
             <div class="my-1.5 h-px bg-black/[0.06] dark:bg-white/[0.07]"></div>
             <div class="px-3 py-1 flex items-center justify-between">
@@ -1308,27 +1359,34 @@
         state.idleTimer = setTimeout(() => { lockApp(); }, state.lockConfig.idleMinutes * 60 * 1000);
       }
 
-      // ---------- Theme ----------
+      // ---------- Theme (Light / Dark / Amoled) ----------
+      const VALID_THEMES = ['light', 'dark', 'amoled'];
       function applyTheme(theme) {
-        const isDark = theme === 'dark';
+        const mode = VALID_THEMES.includes(theme) ? theme : 'light';
+        const isDark = mode === 'dark' || mode === 'amoled';
         document.documentElement.classList.toggle('dark', isDark);
+        document.documentElement.classList.toggle('amoled', mode === 'amoled');
+
+        const themeColor = mode === 'amoled' ? '#000000' : (mode === 'dark' ? '#0b0b0c' : '#f6f6f4');
+        document.querySelectorAll('meta[name="theme-color"]').forEach((m) => m.setAttribute('content', themeColor));
+
         const icon = document.getElementById('iconThemeMenu');
-        const label = document.getElementById('labelThemeMenu');
-        if (icon) icon.setAttribute('data-lucide', isDark ? 'sun' : 'moon');
-        if (label) label.textContent = isDark ? 'Mode Terang' : 'Mode Gelap';
+        if (icon) icon.setAttribute('data-lucide', mode === 'light' ? 'sun' : (mode === 'amoled' ? 'contrast' : 'moon'));
+
+        const actCls = 'py-1.5 rounded-lg transition text-center bg-white dark:bg-[#232328] text-zinc-900 dark:text-white shadow-sm';
+        const idleCls = 'py-1.5 rounded-lg transition text-center text-zinc-500 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-white';
+        document.querySelectorAll('[data-theme-choice]').forEach((btn) => {
+          btn.className = btn.getAttribute('data-theme-choice') === mode ? actCls : idleCls;
+        });
+
+        try { localStorage.setItem(LS_THEME, mode); } catch (err) {}
         if (window.lucide) lucide.createIcons();
       }
 
       function initTheme() {
         let saved = null;
         try { saved = localStorage.getItem(LS_THEME); } catch (err) {}
-        applyTheme(saved || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'));
-      }
-
-      function toggleTheme() {
-        const next = document.documentElement.classList.contains('dark') ? 'light' : 'dark';
-        try { localStorage.setItem(LS_THEME, next); } catch (err) {}
-        applyTheme(next);
+        applyTheme(VALID_THEMES.includes(saved) ? saved : (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'));
       }
 
       // ---------- Toast & Clipboard ----------
@@ -2177,7 +2235,11 @@
         ['click', 'keydown', 'touchstart'].forEach((ev) => document.addEventListener(ev, resetIdleTimer, { passive: true }));
 
         document.getElementById('btnQuickLock').addEventListener('click', lockApp);
-        document.getElementById('btnThemeToggle').addEventListener('click', () => { toggleTheme(); dropdown.classList.add('hidden'); });
+        document.getElementById('themeSegmented').addEventListener('click', (e) => {
+          const btn = e.target.closest('[data-theme-choice]');
+          if (!btn) return;
+          applyTheme(btn.getAttribute('data-theme-choice'));
+        });
         document.getElementById('btnPrivacyBlur').addEventListener('click', () => {
           state.privacyBlur = !state.privacyBlur;
           const btn = document.getElementById('btnPrivacyBlur');
